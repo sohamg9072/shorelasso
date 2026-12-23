@@ -110,15 +110,6 @@ flowchart LR
 
 The project is now moving from the original university pitch concept into real-world fabrication. Engineering decisions, rationale, rejected alternatives, and build changes are tracked in [`skimmer_design_log.md`](./skimmer_design_log.md).
 
-### Active Roadmap
-
-- **Phase 1 — Single-Bot v1:** Lightweight PVC bridge, quick-detach passive net sock, emergency recovery rope, and Phase-2-ready hardware provisions.
-- **Phase 2 — Two-Bot Cooperative Pair-Trawler:** Two coordinated vessels deploying a shared net between them for wider sweeps.
-
-> **Additive-Only Policy:** `skimmer_design_log.md` is an additive engineering notebook. Existing entries must never be deleted unless explicitly requested by the user or directly superseded by a confirmed change. All updates must be additive so design history, rationale, and rejected or alternative concepts are never lost.
-
----
-
 ## The Team
 
 - Soham
