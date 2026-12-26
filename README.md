@@ -2,103 +2,175 @@
 
 *Decoupled Air-Scout & Dry Shore-Winch Purse-Seine System for Low-Cost Inland Waterway Plastic Removal*
 
-- **Zero Wet Payload on Water:** Featherlight (<2.5 kg) air-scout never carries trash; dry shore winch hauls 20–40 kg
-- **100% Weed & Bag Immune:** Zero submerged propellers or conveyors (<5 cm draft skims over water hyacinth)
-- **Prototype Cost:** ₹17,100 (~$201 USD) DIY | Scales commercially to **ShoreLasso Pro** at ₹1.28 Lakh
-- **Zero Human Wading:** 20° folding beaching ramp dumps directly onto shore; built-in tether fail-safe recovery
+![60 cm ShoreLasso Air-Scout Showcase](./assets/air_scout_showcase.png)
+
+> **Active Build:** **Robotics Club, IIT Ropar — Showcase Prototype**
+
+- **Zero Wet Payload on Water:** Featherlight Air-Scout (`~1.4 kg` prototype / `<2.5 kg` field-scale) never carries trash; a dry shore winch handles 100% of heavy hauling (`20–40 kg` at field scale).
+- **100% Weed & Bag Immune:** Zero submerged propellers or conveyors (`~0.64 cm` bare draft on the 60 cm prototype; `<5 cm` field spec) skims cleanly over water hyacinth and polythene bags.
+- **Zero-Human-Touch Capture & Unloading:** Continuous bottom-hem drawstring + **45° one-way ramp peg** closes the net pouch around floating bottles, slips off automatically, and hauls debris straight up a wetted **20° ramp**.
+- **Ultra-Low Cost & Scalable:** **₹8,428** all-new showcase prototype (**~₹5,000–₹5,900** with club battery/PSU/MCU inventory) | **₹17,100** field-hardened prototype | Scales commercially to **ShoreLasso Pro** at **₹1.28 Lakh**.
+
+---
 
 ## Pitch Deck & Presentation
 
 <!-- TODO: Insert link or relative path to the ShoreLasso Pitch Deck PDF / Canva Deck below -->
 > 📄 **ShoreLasso Pitch Deck:** [Insert Pitch Deck PDF / Slide Link Here](INSERT_DECK_LINK_OR_PATH_HERE)
 
+---
+
 ## The Problem
 
-- **Global & Inland Floating Plastic Crisis:** 11–20M metric tons of plastic enter aquatic ecosystems yearly (80%+ via runoff and inland rivers); only ~1% stays afloat while 90%+ bio-fouls and sinks; 100,000+ marine mammals and 1M+ seabirds are killed annually.
-- **Hazardous Manual Cleanup:** Crewed diesel cleanup boats cost ₹1–1.2 lakh/month in labor and fuel, while manual removal exposes workers to pathogen-filled water, toxic runoff, and sharp submerged debris.
+- **Global & Inland Floating Plastic Crisis:** **11–20M metric tons** of plastic enter aquatic ecosystems annually (**80%+** via runoff and inland rivers). Only **~1%** remains afloat while **90%+** bio-fouls and sinks permanently; **100,000+** marine mammals and **1M+** seabirds die every year.
+- **Hazardous Manual Cleanup:** Crewed diesel cleanup boats cost **₹1–1.2 lakh/month** in labor and fuel, while manual collection exposes workers to pathogen-filled water, toxic runoff, and sharp submerged debris.
 - **Why Conventional Skimmer Boats Fail:**
   - *Submerged Propeller Fouling:* Screw thrusters tangle in fishing lines, polythene bags, and weeds within hours.
-  - *Payload & Conveyor Drag:* Carrying wet plastic and running motorized conveyors drains small batteries in <2 hours and risks capsizing.
-  - *Capital Barrier:* Commercial autonomous skimmers (WasteShark, Clearbot) cost $10,000–$35,000+, pricing out Tier-2/3 municipal lakes, temple tanks, and local water boards.
+  - *Payload & Conveyor Drag:* Hauling wet debris and running onboard conveyors drains small batteries in under 2 hours and risks capsizing.
+  - *Capital Barrier:* Commercial autonomous skimmers (WasteShark, Clearbot) cost **$10,000–$35,000+**, pricing out Tier-2/3 municipal lakes, temple tanks, and local water boards.
+
+---
 
 ## The ShoreLasso Solution (Architectural Inversion)
 
-**Core Principle:** Decouple locomotion from trash hauling so the floating robot never carries wet payload. A featherlight air-propelled scout glides over weeds to drape an unloaded 15 m floating purse-seine around surface litter, hands the tow-ring back to shore, and lets a dry shore winch cinch the bottom and haul wet debris up a 20° ramp.
+ShoreLasso solves the wet-payload trap by **decoupling locomotion from trash hauling**. Instead of forcing a small battery-powered hull to carry heavy, waterlogged debris, the Air-Scout only tows an **unloaded** floating net curtain around surface litter, leaving 100% of the heavy pulling and unloading to dry shore power.
 
-```mermaid
-flowchart LR
-    A["Shore Vision / Manual Controller<br/>(ESP-NOW)"] --> B["Featherlight Air-Scout<br/>(&lt;2.5 kg, +5° rear-pusher BLDCs)"]
-    B --> C["Deploys 15 m Knotless<br/>Purse-Seine"]
-    C --> D["1.2 m PVC V-Funnel Dock<br/>+ Pin-Drop Release"]
-    D --> E["Dry 12 V Worm-Gear Shore Winch<br/>+ Bottom Cinch Line"]
-    E --> F["20° Folding PVC/HDPE Tarp Ramp<br/>(20–40 kg Zero-Wading Dump)"]
-```
+![ShoreLasso Concept Overview — Air-Scout, Floating Purse-Seine Loop, Dry Shore Winch and Ramp](./assets/lassobot_concept.png)
 
-### 4-Step Operating Cycle
+### Zero-Human-Catch Operating Cycle (Two-Stage Drawstring & 45° Peg)
 
-1. **Shore Setup & Targeting:** Anchor one end of the 15 m purse-seine beside the folding 20° ramp; steer manually over ESP-NOW (Phase A) or via 4 m pole 1080p webcam + OpenCV planar homography (Phase B).
-2. **Weed-Immune Encirclement:** Air-scout (<5 cm draft, props tilted +5° upward so wash blows strictly aft/upward without blowing empty PET bottles away) sweeps an unloaded U-loop around floating litter.
-3. **Shore Handoff & Bottom Cinching:** Scout enters the 1.2 m floating PVC V-funnel dock, triggers its waterproof servo pin-drop hook to hand the tow-ring to the shore winch, and the bottom purse/cinch line closes the lower net skirt so bottles cannot duck under.
-4. **Dry-Shore Heavy Haul & Dump:** Self-locking 12 V worm-gear wiper winch reels at 0.25–0.35 m/s, pulling 20–40 kg of wet plastic and weeds straight up the wetted 20° ramp in under 4 minutes. If the scout ever loses power or comms mid-pond, the attached floating net line acts as an automatic shore recovery tether.
+The 5 m demo net (15 m at field scale) starts as an **open floating curtain**—never a closed loop—with **Wing A** hooked onto a **45° upward-angled one-way peg** at the ramp mouth and **Wing B** clipped to the Air-Scout's stern pin-drop latch. One continuous **2 mm floating polypropylene drawstring** runs from the dry shore winch, passes freely through Wing A's bottom ring, threads through slick **20 mm bottom-hem curtain rings**, and terminates permanently on Wing B's **25 cm vertical V-bridle**.
 
-## Subsystem Architecture Summary
+1. **Shore Setup & Encirclement (Open U-Loop):** Wing A sits on the 45° peg while the Air-Scout sweeps around floating bottles, unspooling the floating curtain into a wide U-shape. Because the drawstring rides inside the bottom hem, zero rope cuts across the bottle patch.
+2. **Drive-By Pin-Drop (Zero Human Handoff):** The Air-Scout sweeps back to the ramp mouth (`~0.8–1.0 m` to the right of Wing A), triggers its **MG90S 180° servo** to release Wing B into the water, and parks clear. No human ever catches a ring.
+3. **Stage 1 — Automatic Pouch Closure:** The shore winch begins reeling. Because Wing A is pinned on the 45° peg while the drawstring slides freely through Wing A's ring, **only Wing B moves first**—pulling flush against Wing A to seal the U-loop with zero sideways skew.
+4. **Stage 2 — Simultaneous Auto-Slip & Ramp Dump:** The instant Wing B locks against Wing A, full winch tension transfers up the wetted **20° ramp**, smoothly slipping Wing A off the angled peg and hauling both wings up together directly onto a dry collection tray. If the scout loses power or comms mid-pond, the floating line serves as an automatic shore recovery tether.
 
-### Featherlight Air-Scout (<2.5 kg)
-Flat XPS foam/PVC sled (<5 cm draft) with two 3 cm passive rear skegs swept back 45°; 2× stern rear-pusher A2212 1000KV BLDC motors + 30 A ESCs + 1045 propellers in wire safety shrouds, tilted +5° upward (40–55% throttle, ~80–110 W); centerline stern bridle with waterproof servo pin-drop hook aligned with centerline/center of lateral resistance; ESP32 + MPU6050/magnetometer + 5 V 3 A buck converter in an IP65 box, powered by a 3S 2200–3300 mAh LiPo.
+---
 
-### 15 m Knotless Purse-Seine Boom
-15 mm knotless HDPE fishing net (15–25% lower hydrodynamic drag vs. knotted mesh); 3 mm braided floating polypropylene rope top float-line threaded through sliced pool-noodle/EPE foam cylinders (5–8 cm freeboard); 25–35 cm submerged skirt; lightly weighted bottom lead-line with plastic purse rings every ~1.5 m and a secondary 3 mm floating PP bottom cinch line routed back to shore.
+## System Architecture
 
-### Dry Shore Station
-Single heavy 12 V automotive worm-gear wiper motor (15–25 N·m, self-locking) driving an 8 cm PVC spool via a BTS7960 43 A H-bridge, powered by a 12 V 20 A SMPS or 12 V 18 Ah SMF battery; 1.5–2 m wide folding 20° frame of 32 mm PVC pipes wrapped in slick HDPE tarpaulin (optional 3–4 free-spinning lower-lip PVC rollers if ramp pull exceeds 18 kgf), paired with a 1.2 m floating PVC V-funnel dock at the ramp mouth.
+![ShoreLasso Prototype Technical System Block Diagram](./assets/system_block_diagram.png)
 
-### Staged Control & Guidance
-- **Phase A (Manual First):** Second ESP32 + thumb joystick (or laptop) over ESP-NOW (<5 ms latency, 100–200 m range).
-- **Phase B (Shore-Pole Autonomy):** 4 m telescoping pole + 1080p USB webcam angled 30°–45° downward + laptop OpenCV planar homography streaming `(forward, yaw)` setpoints to the scout over ESP-NOW.
+### 1. Showcase Air-Scout Boat (`~1.4 kg`, `600 × 380 × 55 mm`)
 
-## Prototype Bill of Materials (₹17,100 DIY | ₹1.28L Commercial Scale)
+| Attribute | Showcase Prototype Specification | Engineering Rationale |
+| --- | --- | --- |
+| **Hybrid Sandwich Hull** | **50 mm Closed-Cell XPS Foam** core (`<400 g`) + **laser-cut 3 mm Plywood** *(or 3 mm Matte Acrylic)* top deck + **Matte Adhesive Vinyl Wrap** | Ultra-light, unsinkable, `~0.64 cm` bare draft, `GM_T = 182 cm`. Deck cut on TL Lab's **SIL Accucut 1212 (100W CO₂ laser)** — *never laser-cut PVC Sunboard or XPS foam*. |
+| **Avionics Canopy** | One-piece vacuum-formed **0.5 mm clear PETG dome** (**Mayku FormBox**) or 3 mm clear acrylic hatch + **5 V Cyan Status LEDs** (`GPIO 23 + 330 Ω`, 40% cap) | Seamless splash protection showcasing tidy internal wiring and live link-status LEDs. |
+| **3D-Printed Parts** | **Bambu Lab H2S** (PETG / ABS / ASA): twin `+5°` motor pylons on a **350 mm cross-brace**, merged **figure-8 double prop shrouds**, twin **45° swept weed-free skegs**, centerline stern pin-drop latch | `+5°` upward prop tilt directs slipstream strictly aft/upward (zero empty PET bottle blowback); figure-8 shrouds eliminate overhanging snags. |
+| **Propulsion** | **2× A2212 1000KV BLDC** + **2× SimonK 30A ESCs** (**RED BEC wires removed**) + **1045 CW/CCW props** + hub reducer rings + M5 Nyloc nuts | Firmware caps cruise at **55% throttle** (`0.40–0.55 m/s` towing prevents bottle duck-under). Optional **75% Sport Mode** (with 20 A fuse) for bare-hull sprint runs (`~1.8–2.2 m/s`). |
+| **Power & Release** | **Bonka 3S 2200 mAh 35C LiPo** (recessed forward bay) → XT60 + **15 A fuse** + **15 A rocker switch** → ESC bus + **LM2596 5.00 V Buck** (`+ 1000 µF` cap) → **ESP32-WROOM-32** + **MG90S 180° servo** (`GPIO 21`, `25°` lock / `115°` drop) | Boat 5 V rail draws `0.37 A` cruise / `1.40 A` peak (safely within LM2596 continuous rating). Disconnect 5 V jumper when flashing ESP32 over USB. |
 
-| Subsystem | Components (Indian OTS Sourcing) | Qty | Subtotal (₹) |
+### 2. Mechanical Blueprint & Field-Scale Reference
+
+![Air-Scout Mechanical Blueprint Showing CG, CLR, +5 Degree Elevated Pushers, Swept Skegs, and Isolated Compass Mast](./assets/air_scout_blueprint.jpg)
+
+*Orthographic reference showing longitudinal **CG / CLR** alignment, anti-dive bow rake, **+5° upward prop wash**, **45° swept rear skegs**, centerline stern pin-drop latch, and field-scale upgrades (IP65 box, elevated compass mast, and orange vision deck patch for Phase B OpenCV tracking).*
+
+### 3. Dry Shore Station, Winch & Staged Control
+
+- **Dry Shore Winch (Showcase Build):** **12 V 30 RPM Johnson Grade A Geared Motor** (`25.9 kg·cm`, 6 mm D-shaft) + 3D-printed `30–40 mm` spool driven by a **BTS7960 43A H-Bridge** on a **12 V 5 A AC-DC Adapter / Bench PSU** *(upgrades to a self-locking 12 V worm-gear wiper motor + 12 V 20 A SMPS / 18 Ah SMF battery for 20–40 kg field-scale hauls)*.
+- **Anti-OCP Soft-Start & Active Dynamic Braking:** Because Johnson spur gears are not self-locking and startup surges (`~7.5 A`) can trip a `12 V 5 A` adapter's OCP, firmware drives `RPWM`/`LPWM` at **20 kHz** with a **1.28 s soft-start ramp** (`4 counts / 20 ms`), caps payout at **40% duty**, and holds `R_EN + L_EN = HIGH` (`GPIO 22`) so `RPWM = LPWM = 0` engages **Active Low-Side Dynamic Braking**.
+- **Control Link (Phase A & Phase B):**
+  - **Phase A (Manual Control):** Shore **ESP32-WROOM-32** + **PS2 Joystick** (`3.3 V` VCC) + pushbuttons + E-Stop communicating over **2.4 GHz ESP-NOW** (`<5 ms` latency, `100–200 m` range, `>500 ms` watchdog kills ESCs to `1000 µs`).
+  - **Laptop Mission Control & Phase B Vision:** Shore ESP32 connects to a laptop over **USB-Serial** for live UI / keyboard control and **Phase B OpenCV** planar homography using a smartphone (`DroidCam`/`IP Webcam`) or elevated 4 m pole 1080p webcam.
+
+---
+
+## Verified ESP32 Pinout & Electrical Rules
+
+Both nodes avoid all **ADC2 pins** (incompatible with ESP-NOW/Wi-Fi), boot-strapping pins (`GPIO 0, 2, 5, 12, 15`), and `INPUT_PULLUP` on input-only pins (`GPIO 34–39`).
+
+### Boat Node (`Air-Scout ESP32-WROOM-32`)
+
+| ESP32 GPIO | Mode | Peripheral | Critical Electrical & Firmware Rule |
+| --- | --- | --- | --- |
+| **GPIO 18** | `OUT_PWM (50 Hz)` | Left SimonK 30A ESC | `1000 µs` arm (3 s); `1100–1595 µs` active (55% cap). **Remove RED BEC wire.** |
+| **GPIO 19** | `OUT_PWM (50 Hz)` | Right SimonK 30A ESC *(or Rudder)* | Identical 50 Hz timing. **Remove RED BEC wire.** |
+| **GPIO 21** | `OUT_PWM (50 Hz)` | MG90S 180° Pin-Drop Servo | Powered from 5.00 V LM2596 + `1000 µF` cap (`25°` lock / `115°` release). |
+| **GPIO 23** | `OUT_DIG` | 5 V Status LED / WS2812B DIN | `330 Ω` series resistor on WS2812B data line; cap brightness at 40%. |
+| **GPIO 34** | `IN_ADC1` | *(Optional)* 3S Voltage Divider | `100 kΩ + 27 kΩ` scales `12.6 V` → `2.68 V` safely on ADC1. |
+
+### Shore Node (`Controller + Winch ESP32-WROOM-32`)
+
+| ESP32 GPIO | Mode | Peripheral | Critical Electrical & Firmware Rule |
+| --- | --- | --- | --- |
+| **GPIO 34 / 35** | `IN_ADC1` | PS2 Joystick `VRY` / `VRX` | Power joystick VCC from **3.3 V**; apply `±250` count deadband around `2048`. |
+| **GPIO 25** | `INPUT_PULLUP` | Pin-Drop Trigger Button | Active-LOW with debounce to prevent accidental mid-pond drop. |
+| **GPIO 26 / 27** | `INPUT_PULLUP` | Winch `HAUL` / `PAYOUT` Buttons | Active-LOW; `HAUL` triggers 1.28 s soft-start, `PAYOUT` capped at 40%. |
+| **GPIO 32** | `INPUT_PULLUP` | Software E-Stop Toggle | Sends `estop=1` to kill Boat ESCs and immediately engages active winch brake. |
+| **GPIO 16 / 17** | `OUT_PWM (20 kHz)` | BTS7960 `RPWM` / `LPWM` | Mutually exclusive 8-bit LEDC PWM; always clear opposite channel to `0` first. |
+| **GPIO 22** | `OUT_DIG` | BTS7960 `R_EN + L_EN` (Tied) | Hold `HIGH` for Haul, Payout, and **Active Brake**; `LOW` only to coast. Power BTS7960 VCC from **3.3 V**; leave `R_IS`/`L_IS` disconnected. |
+
+---
+
+## Bill of Materials
+
+### Showcase Prototype BOM (100% All-New Verified Indian Sourcing)
+
+| Subsystem | Verified Part (Indian SKU / Spec) | Qty | Subtotal (₹) |
 | --- | --- | :---: | ---: |
-| **Air-Scout Propulsion** | A2212 1000KV BLDC + 30 A ESC + 1045 Prop + wire guards | 2 | ₹1,600 |
-| **Air-Scout Avionics** | ESP32 + MPU6050/Compass + 5 V 3 A Buck Converter | 1 | ₹850 |
-| **Air-Scout Power** | 3S 2200–3300 mAh LiPo + Balance Charger | 1 | ₹2,400 |
-| **Air-Scout Hull & Release** | XPS Foam/PVC sled + safety shrouds + waterproof servo pin-drop hook | 1 | ₹1,850 |
-| **Dry Shore Winch & Power** | Heavy 12 V worm-gear wiper motor + BTS7960 driver + 12 V 20 A SMPS / 18 Ah SMF battery | 1 | ₹3,700 |
-| **Purse-Seine & Ramp** | 15 m knotless HDPE net + foam floats + folding 20° PVC/tarp ramp + 80 m floating PP rope | 1 | ₹3,400 |
-| **Shore Guidance** | 4 m telescoping pole + 1080p USB webcam | 1 | ₹1,800 |
-| **Waterproofing & Misc.** | IP65 box, connectors, fuses, sealant, stainless fasteners (~10% buffer) | 1 | ₹1,500 |
-| **Total Prototype Cost** | — | — | **₹17,100** |
+| **Air-Scout Drive** | A2212 1000KV BLDC + SimonK 30A ESC + 1045 Prop Set *(Robu SKU 5923)* | 2 | ₹1,616 |
+| **Boat Battery** | Bonka 11.1 V 2200 mAh 3S 35C LiPo *(ElectronicsComp)* | 1 | ₹1,769 |
+| **LiPo Charger** | IMAX B3 AC Pro 2S–3S Balance Charger *(Robu SKU 7364)* | 1 | ₹349 |
+| **Shore Winch Motor** | Pro-Range 12 V 30 RPM Johnson Grade A *(Robu SKU 19048, 25.9 kg·cm)* | 1 | ₹579 |
+| **Winch Driver** | BTS7960 43A Dual H-Bridge *(Robu SKU 456144)* | 1 | ₹297 |
+| **Shore 12 V Power** | Enclosed 12 V 5 A 60 W AC-DC Adapter *(Robu SKU 15264)* | 1 | ₹425 |
+| **MCUs (Boat + Shore)** | ESP32-WROOM-32 38-Pin DevKit | 2 | ₹910 |
+| **Pin-Drop Servo** | MG90S **180° Positional** Metal-Gear Servo *(ElectronicsComp EC-1923)* | 1 | ₹260 |
+| **Power Glue & Safety** | LM2596 5 V buck, PS2 joystick, 1000 µF caps, 15 A fuse, XT60s, M5 Nyloc nuts, prop reducer rings, rocker E-stop, wires | 1 lot | ₹400 |
+| **Hull, Canopy, Net & Ramp** | 50 mm XPS, laser-cut 3 mm Plywood/Acrylic, vinyl wrap, 0.5 mm PETG canopy, 5 V cyan LEDs, 5 m net, 2 mm PP rope, 20° ramp | 1 lot | ₹1,057 |
+| **Shipping + 10% Buffer** | Courier + spare props & minor fasteners | — | ₹766 |
+| **All-New Total** | **Twin-Prop Showcase Ceiling: ₹8,500** *(Single-prop lean fallback: ~₹7,715)* | — | **₹8,428** |
 
-## Build-First Workflow & Post-Build Pond Validation
+*Club-Inventory Offset Note:* Final out-of-pocket spend drops by **₹2,500–₹3,400** when standard lab items (3S LiPo, balance charger, 12 V bench PSU, or spare ESP32s) are borrowed from club stock.
 
-The team follows a **build-first, bench-test-first** approach before scouting a deployment pond.
+### Scaling Path: Showcase Prototype → Field Prototype → `ShoreLasso Pro`
 
-### Pre-Pond Bench Checks
-1. **Air-Prop Blowback & Thrust Check:** Bench-test twin A2212 rear-pushers tilted +5° upward at 40–55% throttle beside empty PET bottles on a smooth floor/tub to confirm zero forward/sideways blowback and verify differential steering + ESP-NOW failsafe cutoffs.
-2. **Dry Winch & Ramp Pull Check:** Test the 12 V wiper-motor winch hauling a 15–20 kg weighted sack up the wetted 20° PVC/tarp ramp at 0.25–0.35 m/s; verify peak spring-scale pull stays ≤15 kgf (add lower-lip PVC rollers if >18 kgf).
-3. **Tub Float & Pin-Drop Check:** Confirm air-scout total weight stays <2.5 kg, draft <5 cm, IP65 box seals hold, and servo pin-drop releases cleanly under line tension.
+| Tier | Target Scope | Key Upgrades | Estimated Cost |
+| --- | --- | --- | ---: |
+| **Showcase Prototype** | 5 m net, calm-water demo & video | Johnson Grade A 30 RPM winch, 3S 2200 mAh LiPo, 12 V 5 A PSU, laser-cut/3D-printed 60 cm Air-Scout | **₹8,428** *(all-new)* |
+| **Field Prototype** | 15 m knotless HDPE purse-seine, 20–40 kg wet haul | 12 V automotive worm-gear wiper motor (`15–25 N·m`), 12 V 18 Ah SMF battery, 1.2 m V-funnel dock, 4 m pole 1080p OpenCV webcam, MPU6050/Compass | **₹17,100** (~$201) |
+| **ShoreLasso Pro** | Municipal lakes, temple tanks, canals | Molded HDPE hull, 500 kg capstan winch, 30 m boom, FRP ramp, 200 W solar, passive magnetic auto-dock | **₹1.28 Lakh** |
 
-### Post-Build Pond Criteria
-- **Bank Geometry:** One clear, gently sloped 3–4 m shore bank for the winch, ramp, and 4 m camera pole.
-- **Water Conditions:** Sheltered, calm water with at least 0.5 m depth across a ~20 m × 20 m open pocket so the 25–35 cm net skirt clears the bottom cleanly.
-- **First Water Validation:** Verify zero bottle escape under the 25–35 cm skirt at 0.25–0.35 m/s haul speed and complete a full manual encirclement + winch dump in under 4 minutes before enabling Phase B OpenCV autonomy.
+---
+
+## Development Phases & Verification Plan
+
+### Build Phases
+1. **Phase 1 — CAD, Schematics & Firmware Simulation:** Complete CAD assembly (hull, +5° pylons, figure-8 shrouds, pin-drop latch, Johnson D-shaft spool, 45° peg), two-sheet EasyEDA/KiCad schematics, and Wokwi firmware simulation (ESP-NOW packet loop, 55% throttle cap, 500 ms failsafe, 20 kHz winch soft-start, and active braking).
+2. **Phase 2 — Lab Fabrication & Dry Bench Checks:** Laser-cut deck (`SIL Accucut 1212`), vacuum-form PETG dome (`Mayku FormBox`), 3D-print mounts/shrouds (`Bambu Lab H2S`), assemble 5 m net + 20° ramp, and pass all dry bench checks.
+3. **Phase 3 — Calm-Water Validation & Showcase Capture:** Run full encirclement + zero-human-touch winch haul trials, bare Air-Scout Sport Mode sprint run, and Phase B OpenCV vision integration.
+
+### Pre-Pond Dry Bench Checks
+1. **Air-Prop Blowback & Failsafe Check:** Verify twin `+5°` A2212 rear-pushers at 40–55% throttle produce zero forward/sideways blowback on empty PET bottles and immediately cut to `1000 µs` on `>500 ms` signal loss or E-Stop.
+2. **Drawstring & Ramp Haul Check:** Confirm Stage 1 (Wing B closes flush to pinned Wing A) transitions cleanly into Stage 2 (Wing A slips off the 45° peg and both ends climb the wetted 20° ramp smoothly without tripping 5 A PSU OCP).
+3. **Tub Float & Pin-Drop Check:** Confirm total boat weight `~1.4 kg`, draft `<1 cm`, waterproof electronics seal, and clean MG90S pin release under line tension.
+
+---
 
 ## Market Scope & Commercial Path (`ShoreLasso Pro`)
 
-- **Addressable Market:** $370M (2025) → $520M+ by 2032 (5.1% CAGR), targeting Tier-2/3 municipal lakes, temple tanks, canals, and eco-resorts.
+- **Addressable Market:** **$370M+ growing to $520M+ (5.1% CAGR)** across Tier-2/3 municipal lakes, temple tanks, urban canals, and eco-resorts.
 - **Revenue Streams:**
-  - **RaaS:** ₹20–25k/month municipal contracts.
-  - **B2G Hardware Sales & 15–20% AMC.**
-  - **DaaS / ESG-CSR Plastic Offset Credits.**
+  1. **RaaS (Robotics-as-a-Service):** ₹20–25k/month municipal and lake-trust cleanup contracts.
+  2. **B2G Hardware Sales & AMC:** Smart-city sanitation fleet sales bundled with 15–20% Annual Maintenance Contracts.
+  3. **DaaS & ESG/CSR Credits:** Water-quality telemetry mapping and plastic offset credits.
+
+---
 
 ## Engineering Design Log & Additive-Only Governance
 
-- [ShoreLasso Design Log](./shorelasso_design_log.md)
-- [Repository Rules — AGENTS.md](./AGENTS.md)
+Full architectural evolution, lab-fabrication rules, BOM audits, and test logs are maintained in:
+- [`shorelasso_design_log.md`](./shorelasso_design_log.md) — Complete real-world engineering build log
+- [`AGENTS.md`](./AGENTS.md) — Permanent repository governance rules
 
-Following the Dec 24, 2026 clean-slate reset to ShoreLasso, **all future updates to `shorelasso_design_log.md` are strictly additive (no deletions)**. Prior entries, decision rationale, dates, and specifications must be preserved intact.
+> **Additive-Only Policy:** Following the clean-slate reset to ShoreLasso, **all updates to `shorelasso_design_log.md` are strictly additive**—prior entries, trade-offs, and test logs are preserved permanently.
+
+---
 
 ## The Team
 
-Soham, Prabhnoor, Aarushi
+**Soham** · **Prabhnoor** · **Aarushi**  
+*Robotics Club, IIT Ropar*
