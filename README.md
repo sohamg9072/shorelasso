@@ -105,6 +105,33 @@ Both nodes avoid all **ADC2 pins** (incompatible with ESP-NOW/Wi-Fi), boot-strap
 
 ---
 
+## Carrier Electronics Schematics & Verification
+
+Two electrically isolated carrier boards are built as one EasyEDA Pro project (`ShoreLasso Carrier v1`): **`Board_Boat_Carrier`** (Air-Scout 3S battery, 5 V buck, ESP32/servo/ESC/LED interfaces) and **`Board_Shore_Carrier`** (12 V shore input, 5 V buck, ESP32/joystick/BTS7960/switch interfaces). Both boards are verified with **0 ERC errors** and programmatic netlist safety audits covering exact pin maps, capacitor placement, isolation boundaries, DNP/Exclude-from-PCB properties, and locked LCSC part numbers.
+
+![Boat Node Carrier Schematic](./exports/Board_Boat_Carrier/Board_Boat_Carrier_Schematic.png)
+
+![Shore Node Carrier Schematic](./exports/Board_Shore_Carrier/Board_Shore_Carrier_Schematic.png)
+
+| Board | Schematic Deliverables | Netlists & Audit | Carrier PCB BOM | Reproducible Build / Verification |
+| --- | --- | --- | --- | --- |
+| **`Board_Boat_Carrier`** | [High-res PNG](./exports/Board_Boat_Carrier/Board_Boat_Carrier_Schematic.png) · [PDF](./exports/Board_Boat_Carrier/Board_Boat_Carrier_Schematic.pdf) | [Protel2 Netlist](./exports/Board_Boat_Carrier/Board_Boat_Carrier_Netlist.net) · [JLCEDA Netlist](./exports/Board_Boat_Carrier/Board_Boat_Carrier_Netlist_JLCEDA.json) · [Audit JSON](./exports/Board_Boat_Carrier/Board_Boat_Carrier_Audit.json) | [BOM CSV](./exports/Board_Boat_Carrier/Board_Boat_Carrier_BOM.csv) *(DNP / Exclude from PCB marked)* | [02 build](./scripts/02_boat_carrier.js) · [04 audit/export](./scripts/04_audit_and_export.js) |
+| **`Board_Shore_Carrier`** | [High-res PNG](./exports/Board_Shore_Carrier/Board_Shore_Carrier_Schematic.png) · [PDF](./exports/Board_Shore_Carrier/Board_Shore_Carrier_Schematic.pdf) | [Protel2 Netlist](./exports/Board_Shore_Carrier/Board_Shore_Carrier_Netlist.net) · [JLCEDA Netlist](./exports/Board_Shore_Carrier/Board_Shore_Carrier_Netlist_JLCEDA.json) · [Audit JSON](./exports/Board_Shore_Carrier/Board_Shore_Carrier_Audit.json) | [BOM CSV](./exports/Board_Shore_Carrier/Board_Shore_Carrier_BOM.csv) *(DNP / Exclude from PCB marked)* | [03 build](./scripts/03_shore_carrier.js) · [05 audit/export](./scripts/05_audit_and_export_shore.js) |
+
+*Carrier BOM note:* these CSV files are the **SMD/carrier-board reference BOM — separate from the Showcase Prototype procurement BOM below**.
+
+**Reproducible tooling:** EasyEDA Pro CLI scripts live in [`scripts/`](./scripts/) with the shared invocation wrapper [`scripts/run_invoke.sh`](./scripts/run_invoke.sh). Standalone NGSpice power-verification decks live in [`spice/`](./spice/): [Boat 5 V brownout / MG90S surge](./spice/boat_5v_brownout.cir) and [Shore 12 V winch soft-start / 5 A OCP](./spice/shore_winch_softstart.cir).
+
+**Electrical-hardening callouts:**
+- **Off-board high-current isolation:** the off-board `14 AWG` propulsion harness is isolated as **DNP / Exclude from PCB**; high-current paths remain off-board and enter the carrier only through terminal headers.
+- **3.3 V → 5 V LED level shifting:** an `SN74AHCT1G125` level shifter on `GPIO 23` drives the 5 V status LED/WS2812B data line, with an optional `JP_LED_BYPASS` link.
+- **USB flashing isolation:** `JP_USB_BOAT` and `JP_USB_SHORE` isolate the USB 5 V feed from the ESP32 `VIN` rail when flashing over USB.
+- **KY-023 / EC-1260 joystick header:** `J_JOY` matches the standard PS2 joystick silkscreen exactly — pin 1 `GND`, pin 2 strictly **3.3 V**, pin 3 `VRX`, pin 4 `VRY`, pin 5 `SW` NC.
+- **BTS7960 control header:** `J_BTS_CTRL` is a `2×4` header with `R_IS`/`L_IS` left **NC** and `VCC` tied strictly to **3.3 V**.
+- **Shore switch EMI hardening:** all four shore switches (`ESTOP`, `DROP`, `HAUL`, `PAYOUT`) use `10 kΩ` pull-ups to `3V3_SHORE` plus `100 nF` debounce capacitors to `GND_SHORE`.
+
+---
+
 ## Bill of Materials
 
 ### Showcase Prototype BOM (100% All-New Verified Indian Sourcing)

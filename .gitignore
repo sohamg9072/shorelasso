@@ -1,0 +1,11 @@
+# Raw EasyEDA Pro CLI session/probe logs (not deliverables)
+logs/
+*.stderr.log
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*~
+__pycache__/
+*.pyc

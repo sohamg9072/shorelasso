@@ -1,0 +1,574 @@
+{
+  "board": "Board_Shore_Carrier",
+  "projectId": "b185d7b007ff5c0dc7f4e649d873f994614219de981ac5b2c1fd29e74c4e5e32",
+  "schematicName": "Schematic3",
+  "schematicUuid": "69d6b0d55f4ba030",
+  "pageName": "P1",
+  "pageUuid": "6ffaaed02dc9076c",
+  "pcbName": "PCB3",
+  "pcbUuid": "7e2a8b6c03de70c1",
+  "boardCount": 2,
+  "boardNames": [
+    "Board_Boat_Carrier",
+    "Board_Shore_Carrier"
+  ],
+  "erc": {
+    "errorCount": 0,
+    "warningCount": 2,
+    "errors": [],
+    "warnings": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "c26d54fd0af5a3ce",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "M_WINCH_OFF($1I2)"
+          },
+          {
+            "primitiveId": "11602596aeb77c85",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "J_BTS_MTR_OFF($1I3)"
+          },
+          {
+            "primitiveId": "390488c9800012b4",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "J_SHORE_12V($1I4)"
+          },
+          {
+            "primitiveId": "24b95215fc3670e9",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "C_BTS_BULK($1I5)"
+          },
+          {
+            "primitiveId": "a38c4830f92154d2",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "C_BTS_HF($1I6)"
+          },
+          {
+            "primitiveId": "8ed8d5b882588707",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "J_BTS_PWR($1I7)"
+          },
+          {
+            "primitiveId": "5cc0af03048a48d8",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "J_BUCK_S_IN($1I8)"
+          },
+          {
+            "primitiveId": "899573d79c4078e7",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "J_BUCK_S_OUT($1I9)"
+          },
+          {
+            "primitiveId": "192d26f28d79f921",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "C_SHORE_BULK($1I10)"
+          },
+          {
+            "primitiveId": "35eb225e0034ffa2",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "C_SHORE_HF($1I11)"
+          },
+          {
+            "primitiveId": "e7dfdfba3c140e89",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "JP_USB_SHORE($1I12)"
+          },
+          {
+            "primitiveId": "ced6f8c78cf766bd",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "J_ESP_S_L($1I13)"
+          },
+          {
+            "primitiveId": "b8d15307a6377ca9",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "J_ESP_S_R($1I14)"
+          },
+          {
+            "primitiveId": "e493d292272c795f",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "J_JOY($1I15)"
+          },
+          {
+            "primitiveId": "bd221db5d5dc7de7",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "J_BTS_CTRL($1I16)"
+          },
+          {
+            "primitiveId": "2395a52cb733eeef",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "J_SW_ESTOP($1I17)"
+          },
+          {
+            "primitiveId": "71e0b7aac086e646",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "C_SW_ESTOP($1I18)"
+          },
+          {
+            "primitiveId": "bf7443b18f70807b",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "R_PU_ESTOP($1I19)"
+          },
+          {
+            "primitiveId": "e810411c503d672e",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "J_SW_DROP($1I20)"
+          },
+          {
+            "primitiveId": "6a9fee3f52c9eed9",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "C_SW_DROP($1I21)"
+          },
+          {
+            "primitiveId": "7a0ec7e270aaba08",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "R_PU_DROP($1I22)"
+          },
+          {
+            "primitiveId": "ca4d2f063c0f8ec4",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "J_SW_HAUL($1I23)"
+          },
+          {
+            "primitiveId": "cef46cc732cc595d",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "C_SW_HAUL($1I24)"
+          },
+          {
+            "primitiveId": "e093ab08d7b95f34",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "R_PU_HAUL($1I25)"
+          },
+          {
+            "primitiveId": "88cafbe677b00a53",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "J_SW_PAYOUT($1I26)"
+          },
+          {
+            "primitiveId": "93753472c7647c4d",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "C_SW_PAYOUT($1I27)"
+          },
+          {
+            "primitiveId": "d091c90916c3c9a3",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "R_PU_PAYOUT($1I28)"
+          },
+          {
+            "primitiveId": "e53bc5852d3d77f9",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "TP_12V_S($1I29)"
+          },
+          {
+            "primitiveId": "cb086e41bdb713e8",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "TP_5V_S($1I30)"
+          },
+          {
+            "primitiveId": "191729107fc62e8e",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "TP_3V3_S($1I31)"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "030f1bef280532f1",
+            "sheet": "6ffaaed02dc9076c",
+            "name": "TP_GND_S($1I32)"
+          }
+        ]
+      }
+    ]
+  },
+  "overall": "PASS",
+  "rows": [
+    {
+      "check": "ERC errors/fatalErrors = 0",
+      "status": "PASS",
+      "expected": "0",
+      "actual": "0",
+      "detail": "[]"
+    },
+    {
+      "check": "ERC warnings listed verbatim",
+      "status": "PASS",
+      "expected": "documented",
+      "actual": "2 warning(s)",
+      "detail": "[{\"type\":\"warn\",\"rule\":\"ATTRMATCHCODE\",\"primitives\":[{\"primitiveId\":\"c26d54fd0af5a3ce\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"M_WINCH_OFF($1I2)\"},{\"primitiveId\":\"11602596aeb77c85\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"J_BTS_MTR_OFF($1I3)\"},{\"primitiveId\":\"390488c9800012b4\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"J_SHORE_12V($1I4)\"},{\"primitiveId\":\"24b95215fc3670e9\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"C_BTS_BULK($1I5)\"},{\"primitiveId\":\"a38c4830f92154d2\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"C_BTS_HF($1I6)\"},{\"primitiveId\":\"8ed8d5b882588707\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"J_BTS_PWR($1I7)\"},{\"primitiveId\":\"5cc0af03048a48d8\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"J_BUCK_S_IN($1I8)\"},{\"primitiveId\":\"899573d79c4078e7\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"J_BUCK_S_OUT($1I9)\"},{\"primitiveId\":\"192d26f28d79f921\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"C_SHORE_BULK($1I10)\"},{\"primitiveId\":\"35eb225e0034ffa2\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"C_SHORE_HF($1I11)\"},{\"primitiveId\":\"e7dfdfba3c140e89\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"JP_USB_SHORE($1I12)\"},{\"primitiveId\":\"ced6f8c78cf766bd\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"J_ESP_S_L($1I13)\"},{\"primitiveId\":\"b8d15307a6377ca9\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"J_ESP_S_R($1I14)\"},{\"primitiveId\":\"e493d292272c795f\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"J_JOY($1I15)\"},{\"primitiveId\":\"bd221db5d5dc7de7\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"J_BTS_CTRL($1I16)\"},{\"primitiveId\":\"2395a52cb733eeef\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"J_SW_ESTOP($1I17)\"},{\"primitiveId\":\"71e0b7aac086e646\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"C_SW_ESTOP($1I18)\"},{\"primitiveId\":\"bf7443b18f70807b\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"R_PU_ESTOP($1I19)\"},{\"primitiveId\":\"e810411c503d672e\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"J_SW_DROP($1I20)\"},{\"primitiveId\":\"6a9fee3f52c9eed9\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"C_SW_DROP($1I21)\"},{\"primitiveId\":\"7a0ec7e270aaba08\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"R_PU_DROP($1I22)\"},{\"primitiveId\":\"ca4d2f063c0f8ec4\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"J_SW_HAUL($1I23)\"},{\"primitiveId\":\"cef46cc732cc595d\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"C_SW_HAUL($1I24)\"},{\"primitiveId\":\"e093ab08d7b95f34\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"R_PU_HAUL($1I25)\"},{\"primitiveId\":\"88cafbe677b00a53\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"J_SW_PAYOUT($1I26)\"},{\"primitiveId\":\"93753472c7647c4d\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"C_SW_PAYOUT($1I27)\"},{\"primitiveId\":\"d091c90916c3c9a3\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"R_PU_PAYOUT($1I28)\"},{\"primitiveId\":\"e53bc5852d3d77f9\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"TP_12V_S($1I29)\"},{\"primitiveId\":\"cb086e41bdb713e8\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"TP_5V_S($1I30)\"},{\"primitiveId\":\"191729107fc62e8e\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"TP_3V3_S($1I31)\"}]},{\"type\":\"warn\",\"rule\":\"ATTRMATCHCODE\",\"primitives\":[{\"primitiveId\":\"030f1bef280532f1\",\"sheet\":\"6ffaaed02dc9076c\",\"name\":\"TP_GND_S($1I32)\"}]}]"
+    },
+    {
+      "check": "ERC SHOWDANDLING warnings = 0; only benign ATTRMATCHCODE warnings remain",
+      "status": "PASS",
+      "expected": "0 SHOWDANDLING; ATTRMATCHCODE only",
+      "actual": "SHOWDANDLING=0; non-ATTRMATCHCODE=0",
+      "detail": "[]"
+    },
+    {
+      "check": "Project has exactly 2 boards: Board_Boat_Carrier + Board_Shore_Carrier",
+      "status": "PASS",
+      "expected": "2 boards [Board_Boat_Carrier, Board_Shore_Carrier]",
+      "actual": "[\"Board_Boat_Carrier\",\"Board_Shore_Carrier\"]",
+      "detail": ""
+    },
+    {
+      "check": "Board_Shore_Carrier linked to schematic/page/PCB",
+      "status": "PASS",
+      "expected": "linked schematic/page/PCB",
+      "actual": "sch=Schematic3 page=P1 pcb=PCB3",
+      "detail": ""
+    },
+    {
+      "check": "Board_Boat_Carrier remains intact with schematic/page/PCB",
+      "status": "PASS",
+      "expected": "Board_Boat_Carrier intact",
+      "actual": "sch=Schematic8 pcb=PCB8",
+      "detail": ""
+    },
+    {
+      "check": "JLCEDA PCB netlist contains exactly the 29 placed PCB components",
+      "status": "PASS",
+      "expected": "29 designators",
+      "actual": "29 designators",
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "Net 12V_SHORE exact pin membership",
+      "status": "PASS",
+      "expected": "C_BTS_BULK.1,C_BTS_HF.1,J_BTS_PWR.1,J_BUCK_S_IN.1,J_SHORE_12V.1,TP_12V_S.1",
+      "actual": "C_BTS_BULK.1,C_BTS_HF.1,J_BTS_PWR.1,J_BUCK_S_IN.1,J_SHORE_12V.1,TP_12V_S.1",
+      "detail": "expected 6 pins; actual 6 pins"
+    },
+    {
+      "check": "Net GND_SHORE exact pin membership",
+      "status": "PASS",
+      "expected": "C_BTS_BULK.2,C_BTS_HF.2,C_SHORE_BULK.2,C_SHORE_HF.2,C_SW_DROP.2,C_SW_ESTOP.2,C_SW_HAUL.2,C_SW_PAYOUT.2,J_BTS_CTRL.8,J_BTS_PWR.2,J_BUCK_S_IN.2,J_BUCK_S_OUT.2,J_ESP_S_L.14,J_ESP_S_R.1,J_ESP_S_R.7,J_JOY.1,J_SHORE_12V.2,J_SW_DROP.2,J_SW_ESTOP.2,J_SW_HAUL.2,J_SW_PAYOUT.2,TP_GND_S.1",
+      "actual": "C_BTS_BULK.2,C_BTS_HF.2,C_SHORE_BULK.2,C_SHORE_HF.2,C_SW_DROP.2,C_SW_ESTOP.2,C_SW_HAUL.2,C_SW_PAYOUT.2,J_BTS_CTRL.8,J_BTS_PWR.2,J_BUCK_S_IN.2,J_BUCK_S_OUT.2,J_ESP_S_L.14,J_ESP_S_R.1,J_ESP_S_R.7,J_JOY.1,J_SHORE_12V.2,J_SW_DROP.2,J_SW_ESTOP.2,J_SW_HAUL.2,J_SW_PAYOUT.2,TP_GND_S.1",
+      "detail": "expected 22 pins; actual 22 pins"
+    },
+    {
+      "check": "Net 5V_SHORE exact pin membership",
+      "status": "PASS",
+      "expected": "C_SHORE_BULK.1,C_SHORE_HF.1,JP_USB_SHORE.1,J_BUCK_S_OUT.1,TP_5V_S.1",
+      "actual": "C_SHORE_BULK.1,C_SHORE_HF.1,JP_USB_SHORE.1,J_BUCK_S_OUT.1,TP_5V_S.1",
+      "detail": "expected 5 pins; actual 5 pins"
+    },
+    {
+      "check": "Net ESP_SHORE_VIN exact pin membership",
+      "status": "PASS",
+      "expected": "JP_USB_SHORE.2,J_ESP_S_L.19",
+      "actual": "JP_USB_SHORE.2,J_ESP_S_L.19",
+      "detail": "expected 2 pins; actual 2 pins"
+    },
+    {
+      "check": "Net 3V3_SHORE exact pin membership",
+      "status": "PASS",
+      "expected": "J_BTS_CTRL.7,J_ESP_S_L.1,J_JOY.2,R_PU_DROP.2,R_PU_ESTOP.2,R_PU_HAUL.2,R_PU_PAYOUT.2,TP_3V3_S.1",
+      "actual": "J_BTS_CTRL.7,J_ESP_S_L.1,J_JOY.2,R_PU_DROP.2,R_PU_ESTOP.2,R_PU_HAUL.2,R_PU_PAYOUT.2,TP_3V3_S.1",
+      "detail": "expected 8 pins; actual 8 pins"
+    },
+    {
+      "check": "Net JOY_VRY exact pin membership",
+      "status": "PASS",
+      "expected": "J_ESP_S_L.5,J_JOY.4",
+      "actual": "J_ESP_S_L.5,J_JOY.4",
+      "detail": "expected 2 pins; actual 2 pins"
+    },
+    {
+      "check": "Net JOY_VRX exact pin membership",
+      "status": "PASS",
+      "expected": "J_ESP_S_L.6,J_JOY.3",
+      "actual": "J_ESP_S_L.6,J_JOY.3",
+      "detail": "expected 2 pins; actual 2 pins"
+    },
+    {
+      "check": "Net BTN_ESTOP exact pin membership",
+      "status": "PASS",
+      "expected": "C_SW_ESTOP.1,J_ESP_S_L.7,J_SW_ESTOP.1,R_PU_ESTOP.1",
+      "actual": "C_SW_ESTOP.1,J_ESP_S_L.7,J_SW_ESTOP.1,R_PU_ESTOP.1",
+      "detail": "expected 4 pins; actual 4 pins"
+    },
+    {
+      "check": "Net BTN_DROP exact pin membership",
+      "status": "PASS",
+      "expected": "C_SW_DROP.1,J_ESP_S_L.9,J_SW_DROP.1,R_PU_DROP.1",
+      "actual": "C_SW_DROP.1,J_ESP_S_L.9,J_SW_DROP.1,R_PU_DROP.1",
+      "detail": "expected 4 pins; actual 4 pins"
+    },
+    {
+      "check": "Net BTN_HAUL exact pin membership",
+      "status": "PASS",
+      "expected": "C_SW_HAUL.1,J_ESP_S_L.10,J_SW_HAUL.1,R_PU_HAUL.1",
+      "actual": "C_SW_HAUL.1,J_ESP_S_L.10,J_SW_HAUL.1,R_PU_HAUL.1",
+      "detail": "expected 4 pins; actual 4 pins"
+    },
+    {
+      "check": "Net BTN_PAYOUT exact pin membership",
+      "status": "PASS",
+      "expected": "C_SW_PAYOUT.1,J_ESP_S_L.11,J_SW_PAYOUT.1,R_PU_PAYOUT.1",
+      "actual": "C_SW_PAYOUT.1,J_ESP_S_L.11,J_SW_PAYOUT.1,R_PU_PAYOUT.1",
+      "detail": "expected 4 pins; actual 4 pins"
+    },
+    {
+      "check": "Net BTS_EN exact pin membership",
+      "status": "PASS",
+      "expected": "J_BTS_CTRL.3,J_BTS_CTRL.4,J_ESP_S_R.3",
+      "actual": "J_BTS_CTRL.3,J_BTS_CTRL.4,J_ESP_S_R.3",
+      "detail": "expected 3 pins; actual 3 pins"
+    },
+    {
+      "check": "Net BTS_LPWM exact pin membership",
+      "status": "PASS",
+      "expected": "J_BTS_CTRL.2,J_ESP_S_R.11",
+      "actual": "J_BTS_CTRL.2,J_ESP_S_R.11",
+      "detail": "expected 2 pins; actual 2 pins"
+    },
+    {
+      "check": "Net BTS_RPWM exact pin membership",
+      "status": "PASS",
+      "expected": "J_BTS_CTRL.1,J_ESP_S_R.12",
+      "actual": "J_BTS_CTRL.1,J_ESP_S_R.12",
+      "detail": "expected 2 pins; actual 2 pins"
+    },
+    {
+      "check": "C_BTS_BULK / C_BTS_HF across 12V_SHORE/GND_SHORE at J_BTS_PWR (pin1=12V_SHORE, pin2=GND_SHORE)",
+      "status": "PASS",
+      "expected": "C_BTS_BULK.1=12V_SHORE,.2=GND_SHORE; C_BTS_HF.1=12V_SHORE,.2=GND_SHORE",
+      "actual": "4/4 exact",
+      "detail": "12V_SHORE=[\"C_BTS_BULK.1\",\"C_BTS_HF.1\",\"J_BTS_PWR.1\",\"J_BUCK_S_IN.1\",\"J_SHORE_12V.1\",\"TP_12V_S.1\"]"
+    },
+    {
+      "check": "C_SHORE_BULK / C_SHORE_HF across 5V_SHORE/GND_SHORE at J_BUCK_S_OUT / JP_USB_SHORE (NOT 12 V)",
+      "status": "PASS",
+      "expected": "C_SHORE_BULK.1=5V_SHORE,.2=GND_SHORE; C_SHORE_HF.1=5V_SHORE,.2=GND_SHORE; none on 12V_SHORE",
+      "actual": "4/4 exact",
+      "detail": "5V_SHORE=[\"C_SHORE_BULK.1\",\"C_SHORE_HF.1\",\"JP_USB_SHORE.1\",\"J_BUCK_S_OUT.1\",\"TP_5V_S.1\"]"
+    },
+    {
+      "check": "All PCB component pins match expected net/NC map",
+      "status": "PASS",
+      "expected": "0 mismatches",
+      "actual": "0 mismatches",
+      "detail": ""
+    },
+    {
+      "check": "J_ESP_S_L exact 19-pin map (1=3V3_SHORE,5=JOY_VRY,6=JOY_VRX,7=BTN_ESTOP,9=BTN_DROP,10=BTN_HAUL,11=BTN_PAYOUT,14=GND_SHORE,19=ESP_SHORE_VIN, rest NC)",
+      "status": "PASS",
+      "expected": "{\"1\":\"3V3_SHORE\",\"2\":\"\",\"3\":\"\",\"4\":\"\",\"5\":\"JOY_VRY\",\"6\":\"JOY_VRX\",\"7\":\"BTN_ESTOP\",\"8\":\"\",\"9\":\"BTN_DROP\",\"10\":\"BTN_HAUL\",\"11\":\"BTN_PAYOUT\",\"12\":\"\",\"13\":\"\",\"14\":\"GND_SHORE\",\"15\":\"\",\"16\":\"\",\"17\":\"\",\"18\":\"\",\"19\":\"ESP_SHORE_VIN\"}",
+      "actual": "{\"1\":\"3V3_SHORE\",\"2\":\"\",\"3\":\"\",\"4\":\"\",\"5\":\"JOY_VRY\",\"6\":\"JOY_VRX\",\"7\":\"BTN_ESTOP\",\"8\":\"\",\"9\":\"BTN_DROP\",\"10\":\"BTN_HAUL\",\"11\":\"BTN_PAYOUT\",\"12\":\"\",\"13\":\"\",\"14\":\"GND_SHORE\",\"15\":\"\",\"16\":\"\",\"17\":\"\",\"18\":\"\",\"19\":\"ESP_SHORE_VIN\"}",
+      "detail": ""
+    },
+    {
+      "check": "J_ESP_S_R exact 19-pin map (1=GND_SHORE,3=BTS_EN,7=GND_SHORE,11=BTS_LPWM,12=BTS_RPWM, rest NC)",
+      "status": "PASS",
+      "expected": "{\"1\":\"GND_SHORE\",\"2\":\"\",\"3\":\"BTS_EN\",\"4\":\"\",\"5\":\"\",\"6\":\"\",\"7\":\"GND_SHORE\",\"8\":\"\",\"9\":\"\",\"10\":\"\",\"11\":\"BTS_LPWM\",\"12\":\"BTS_RPWM\",\"13\":\"\",\"14\":\"\",\"15\":\"\",\"16\":\"\",\"17\":\"\",\"18\":\"\",\"19\":\"\"}",
+      "actual": "{\"1\":\"GND_SHORE\",\"2\":\"\",\"3\":\"BTS_EN\",\"4\":\"\",\"5\":\"\",\"6\":\"\",\"7\":\"GND_SHORE\",\"8\":\"\",\"9\":\"\",\"10\":\"\",\"11\":\"BTS_LPWM\",\"12\":\"BTS_RPWM\",\"13\":\"\",\"14\":\"\",\"15\":\"\",\"16\":\"\",\"17\":\"\",\"18\":\"\",\"19\":\"\"}",
+      "detail": ""
+    },
+    {
+      "check": "J_BTS_CTRL exact 2x4 map (1=RPWM,2=LPWM,3/4=EN,5/6=R_IS/L_IS NC,7=3V3_SHORE,8=GND_SHORE)",
+      "status": "PASS",
+      "expected": "{\"1\":\"BTS_RPWM\",\"2\":\"BTS_LPWM\",\"3\":\"BTS_EN\",\"4\":\"BTS_EN\",\"5\":\"\",\"6\":\"\",\"7\":\"3V3_SHORE\",\"8\":\"GND_SHORE\"}",
+      "actual": "{\"1\":\"BTS_RPWM\",\"2\":\"BTS_LPWM\",\"3\":\"BTS_EN\",\"4\":\"BTS_EN\",\"5\":\"\",\"6\":\"\",\"7\":\"3V3_SHORE\",\"8\":\"GND_SHORE\"}",
+      "detail": ""
+    },
+    {
+      "check": "J_BTS_CTRL.5/.6 NC, J_BTS_CTRL.7 strictly 3V3_SHORE, J_JOY.1=GND_SHORE, J_JOY.2 strictly 3V3_SHORE",
+      "status": "PASS",
+      "expected": "BTS_CTRL.5=NC, .6=NC, .7=3V3_SHORE; JOY.1=GND_SHORE, JOY.2=3V3_SHORE",
+      "actual": "BTS_CTRL.5=NC, .6=NC, .7=3V3_SHORE; JOY.1=GND_SHORE, JOY.2=3V3_SHORE",
+      "detail": ""
+    },
+    {
+      "check": "J_JOY exact 1x5 KY-023/EC-1260 map (1=GND_SHORE,2=3V3_SHORE,3=JOY_VRX,4=JOY_VRY,5=NC)",
+      "status": "PASS",
+      "expected": "{\"1\":\"GND_SHORE\",\"2\":\"3V3_SHORE\",\"3\":\"JOY_VRX\",\"4\":\"JOY_VRY\",\"5\":\"\"}",
+      "actual": "{\"1\":\"GND_SHORE\",\"2\":\"3V3_SHORE\",\"3\":\"JOY_VRX\",\"4\":\"JOY_VRY\",\"5\":\"\"}",
+      "detail": ""
+    },
+    {
+      "check": "Zero nets on ESP32 strapping pins (IO0,2,5,12,15)",
+      "status": "PASS",
+      "expected": "all NC",
+      "actual": "all NC",
+      "detail": ""
+    },
+    {
+      "check": "Zero nets on ESP32 flash pins (IO6-11)",
+      "status": "PASS",
+      "expected": "all NC",
+      "actual": "all NC",
+      "detail": ""
+    },
+    {
+      "check": "Switch ESTOP (BTN_ESTOP): J_SW 1=sig/2=GND, C_SW 100nF sig/GND, R_PU 10k sig->3V3_SHORE",
+      "status": "PASS",
+      "expected": "J_SW_ESTOP.1=BTN_ESTOP,.2=GND_SHORE; C_SW_ESTOP.1=BTN_ESTOP,.2=GND_SHORE; R_PU_ESTOP.1=BTN_ESTOP,.2=3V3_SHORE; C=100nF 50V; R=10k 1%",
+      "actual": "J={\"1\":\"BTN_ESTOP\",\"2\":\"GND_SHORE\"}; C={\"1\":\"BTN_ESTOP\",\"2\":\"GND_SHORE\"} (100nF 50V); R={\"1\":\"BTN_ESTOP\",\"2\":\"3V3_SHORE\"} (10k 1%)",
+      "detail": ""
+    },
+    {
+      "check": "Switch DROP (BTN_DROP): J_SW 1=sig/2=GND, C_SW 100nF sig/GND, R_PU 10k sig->3V3_SHORE",
+      "status": "PASS",
+      "expected": "J_SW_DROP.1=BTN_DROP,.2=GND_SHORE; C_SW_DROP.1=BTN_DROP,.2=GND_SHORE; R_PU_DROP.1=BTN_DROP,.2=3V3_SHORE; C=100nF 50V; R=10k 1%",
+      "actual": "J={\"1\":\"BTN_DROP\",\"2\":\"GND_SHORE\"}; C={\"1\":\"BTN_DROP\",\"2\":\"GND_SHORE\"} (100nF 50V); R={\"1\":\"BTN_DROP\",\"2\":\"3V3_SHORE\"} (10k 1%)",
+      "detail": ""
+    },
+    {
+      "check": "Switch HAUL (BTN_HAUL): J_SW 1=sig/2=GND, C_SW 100nF sig/GND, R_PU 10k sig->3V3_SHORE",
+      "status": "PASS",
+      "expected": "J_SW_HAUL.1=BTN_HAUL,.2=GND_SHORE; C_SW_HAUL.1=BTN_HAUL,.2=GND_SHORE; R_PU_HAUL.1=BTN_HAUL,.2=3V3_SHORE; C=100nF 50V; R=10k 1%",
+      "actual": "J={\"1\":\"BTN_HAUL\",\"2\":\"GND_SHORE\"}; C={\"1\":\"BTN_HAUL\",\"2\":\"GND_SHORE\"} (100nF 50V); R={\"1\":\"BTN_HAUL\",\"2\":\"3V3_SHORE\"} (10k 1%)",
+      "detail": ""
+    },
+    {
+      "check": "Switch PAYOUT (BTN_PAYOUT): J_SW 1=sig/2=GND, C_SW 100nF sig/GND, R_PU 10k sig->3V3_SHORE",
+      "status": "PASS",
+      "expected": "J_SW_PAYOUT.1=BTN_PAYOUT,.2=GND_SHORE; C_SW_PAYOUT.1=BTN_PAYOUT,.2=GND_SHORE; R_PU_PAYOUT.1=BTN_PAYOUT,.2=3V3_SHORE; C=100nF 50V; R=10k 1%",
+      "actual": "J={\"1\":\"BTN_PAYOUT\",\"2\":\"GND_SHORE\"}; C={\"1\":\"BTN_PAYOUT\",\"2\":\"GND_SHORE\"} (100nF 50V); R={\"1\":\"BTN_PAYOUT\",\"2\":\"3V3_SHORE\"} (10k 1%)",
+      "detail": ""
+    },
+    {
+      "check": "ESP_SHORE_VIN reaches 5V_SHORE only via JP_USB_SHORE (pin1=5V_SHORE, pin2=ESP_SHORE_VIN; ESP pin19 not 5V)",
+      "status": "PASS",
+      "expected": "JP_USB_SHORE bridges 5V_SHORE -> ESP_SHORE_VIN; no direct 5V on ESP pin19",
+      "actual": "ESP_SHORE_VIN pins=[\"JP_USB_SHORE.2\",\"J_ESP_S_L.19\"]; ESP19=ESP_SHORE_VIN",
+      "detail": ""
+    },
+    {
+      "check": "Single carrier ground GND_SHORE (no GND_BOAT/GND/PGND/etc)",
+      "status": "PASS",
+      "expected": "['GND_SHORE']",
+      "actual": "[\"GND_SHORE\"]",
+      "detail": ""
+    },
+    {
+      "check": "No unexpected PCB nets (exact 14-net set)",
+      "status": "PASS",
+      "expected": "[\"12V_SHORE\",\"3V3_SHORE\",\"5V_SHORE\",\"BTN_DROP\",\"BTN_ESTOP\",\"BTN_HAUL\",\"BTN_PAYOUT\",\"BTS_EN\",\"BTS_LPWM\",\"BTS_RPWM\",\"ESP_SHORE_VIN\",\"GND_SHORE\",\"JOY_VRX\",\"JOY_VRY\"]",
+      "actual": "[\"12V_SHORE\",\"3V3_SHORE\",\"5V_SHORE\",\"BTN_DROP\",\"BTN_ESTOP\",\"BTN_HAUL\",\"BTN_PAYOUT\",\"BTS_EN\",\"BTS_LPWM\",\"BTS_RPWM\",\"ESP_SHORE_VIN\",\"GND_SHORE\",\"JOY_VRX\",\"JOY_VRY\"]",
+      "detail": ""
+    },
+    {
+      "check": "Board 2 isolated: zero Board 1 (BOAT/VBAT) net names on schematic or PCB netlist",
+      "status": "PASS",
+      "expected": "0 hits",
+      "actual": "[]",
+      "detail": ""
+    },
+    {
+      "check": "Off-board M_WINCH_OFF + J_BTS_MTR_OFF proxy have DNP=yes, Convert to PCB=no, Add into BOM=yes",
+      "status": "PASS",
+      "expected": "DNP=yes, Convert to PCB=no, Add into BOM=yes",
+      "actual": "OK",
+      "detail": ""
+    },
+    {
+      "check": "M_WINCH_OFF + J_BTS_MTR_OFF are excluded from PCB JLCEDA netlist",
+      "status": "PASS",
+      "expected": "both absent from PCB netlist",
+      "actual": "both absent",
+      "detail": ""
+    },
+    {
+      "check": "Off-board winch zone is a dashed rectangle enclosing M_WINCH_OFF + J_BTS_MTR_OFF",
+      "status": "PASS",
+      "expected": "dashed (lineType=1) box around both off-board items",
+      "actual": "rect 25,775 240x560 lineType=1",
+      "detail": ""
+    },
+    {
+      "check": "Off-board winch zone label exact text present",
+      "status": "PASS",
+      "expected": "OFF-BOARD WINCH MOTOR HARNESS (DNP / Exclude from PCB)",
+      "actual": "present=true",
+      "detail": ""
+    },
+    {
+      "check": "Off-board winch zone DNP/Exclude + BTS motor-harness/proxy notes present",
+      "status": "PASS",
+      "expected": "DNP/exclude + off-board motor + paired proxy notes",
+      "actual": "checked",
+      "detail": ""
+    },
+    {
+      "check": "LM2596 module dashed box + label present",
+      "status": "PASS",
+      "expected": "dashed box + LM2596 label",
+      "actual": "checked",
+      "detail": ""
+    },
+    {
+      "check": "Schematic net-label inventory matches all 74 pin labels (incl. off-board M_WINCH_OFF + J_BTS_MTR_OFF)",
+      "status": "PASS",
+      "expected": "{\"12V_SHORE\":6,\"GND_SHORE\":22,\"5V_SHORE\":5,\"ESP_SHORE_VIN\":2,\"3V3_SHORE\":8,\"JOY_VRY\":2,\"JOY_VRX\":2,\"BTN_ESTOP\":4,\"BTN_DROP\":4,\"BTN_HAUL\":4,\"BTN_PAYOUT\":4,\"BTS_EN\":3,\"BTS_LPWM\":2,\"BTS_RPWM\":2,\"WINCH_M+\":2,\"WINCH_M-\":2}",
+      "actual": "{\"WINCH_M+\":2,\"WINCH_M-\":2,\"12V_SHORE\":6,\"GND_SHORE\":22,\"5V_SHORE\":5,\"ESP_SHORE_VIN\":2,\"3V3_SHORE\":8,\"BTN_HAUL\":4,\"BTN_PAYOUT\":4,\"JOY_VRY\":2,\"JOY_VRX\":2,\"BTN_ESTOP\":4,\"BTN_DROP\":4,\"BTS_LPWM\":2,\"BTS_RPWM\":2,\"BTS_EN\":3}",
+      "detail": ""
+    },
+    {
+      "check": "Key component values present (1000uF 25V bulk, 100nF HF, 10k pull-ups, jumper)",
+      "status": "PASS",
+      "expected": "{\"C_BTS_BULK\":\"1000uF 25V\",\"C_BTS_HF\":\"100nF 50V\",\"C_SHORE_BULK\":\"1000uF 25V\",\"C_SHORE_HF\":\"100nF 50V\",\"C_SW_ESTOP\":\"100nF 50V\",\"C_SW_DROP\":\"100nF 50V\",\"C_SW_HAUL\":\"100nF 50V\",\"C_SW_PAYOUT\":\"100nF 50V\",\"R_PU_ESTOP\":\"10k 1%\",\"R_PU_DROP\":\"10k 1%\",\"R_PU_HAUL\":\"10k 1%\",\"R_PU_PAYOUT\":\"10k 1%\",\"JP_USB_SHORE\":\"5V_SHORE / ESP_SHORE_VIN\",\"J_BTS_MTR_OFF\":\"BTS7960 M+/M- PROXY 2P\"}",
+      "actual": "all match",
+      "detail": ""
+    },
+    {
+      "check": "All locked LCSC Supplier Part IDs match (J_BTS_CTRL=C58363, J_JOY=C492404, bulk=C407888, 10k=C98220)",
+      "status": "PASS",
+      "expected": "31/31 locked LCSC parts",
+      "actual": "31/31 match",
+      "detail": ""
+    },
+    {
+      "check": "CSV BOM has DNP + Exclude from PCB columns; marks M_WINCH_OFF + J_BTS_MTR_OFF DNP=YES and Exclude=YES",
+      "status": "PASS",
+      "expected": "M_WINCH_OFF + J_BTS_MTR_OFF: DNP=YES, Exclude=YES",
+      "actual": "marked DNP=J_BTS_MTR_OFF,M_WINCH_OFF; Exclude=J_BTS_MTR_OFF,M_WINCH_OFF",
+      "detail": "missingDNP=[] missingExcl=[]"
+    },
+    {
+      "check": "Exports saved: PNG, PDF, Netlist, Netlist_JLCEDA, CSV BOM",
+      "status": "PASS",
+      "expected": "all saved=true",
+      "actual": "{\"png\":true,\"pdf\":true,\"netlist\":true,\"netlistJlc\":true,\"bom\":true}",
+      "detail": ""
+    }
+  ],
+  "exports": {
+    "png": {
+      "path": "/home/soham-gupta/git_repos/shorelasso/exports/Board_Shore_Carrier/Board_Shore_Carrier_Schematic.png",
+      "saved": true,
+      "fileName": "ShoreLasso_Board_Shore_Carrier_Schematic.png",
+      "size": 1519694
+    },
+    "pdf": {
+      "path": "/home/soham-gupta/git_repos/shorelasso/exports/Board_Shore_Carrier/Board_Shore_Carrier_Schematic.pdf",
+      "saved": true,
+      "fileName": "ShoreLasso_Board_Shore_Carrier_Schematic.pdf",
+      "size": 100671,
+      "error": null
+    },
+    "netlist": {
+      "path": "/home/soham-gupta/git_repos/shorelasso/exports/Board_Shore_Carrier/Board_Shore_Carrier_Netlist.net",
+      "saved": true,
+      "fileName": "ShoreLasso_Board_Shore_Carrier_Netlist.net",
+      "size": 39955
+    },
+    "netlistJlc": {
+      "path": "/home/soham-gupta/git_repos/shorelasso/exports/Board_Shore_Carrier/Board_Shore_Carrier_Netlist_JLCEDA.json",
+      "saved": true,
+      "size": 94901
+    },
+    "bom": {
+      "path": "/home/soham-gupta/git_repos/shorelasso/exports/Board_Shore_Carrier/Board_Shore_Carrier_BOM.csv",
+      "saved": true,
+      "size": 2481,
+      "rows": 22
+    }
+  }
+}

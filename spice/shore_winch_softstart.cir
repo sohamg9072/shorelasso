@@ -1,0 +1,66 @@
+* ShoreLasso Board_Shore_Carrier -- winch soft-start / PSU OCP verification
+* -----------------------------------------------------------------------------
+* Purpose:
+*   Verify the 12 V, 5 A shore PSU peak current remains strictly below the
+*   5.0 A OCP trip limit while a 20 kHz PWM half-bridge ramps duty 0% -> 100%
+*   linearly over 1.28 s into the Johnson 30 RPM winch motor model.
+*
+* Model:
+*   - 12.0 V PSU with 50 mOhm source/wiring impedance; 1000 uF bulk with
+*     0.1 Ohm ESR || 100 nF HF bypass precharged to 12 V (evaluates motor
+*     soft-start, not artificial capacitor-charge inrush).
+*   - 20 kHz triangle carrier with a 0% -> 100% linear duty reference over
+*     1.28 s; high-side switch drives a freewheeling half-bridge leg.
+*   - Johnson 30 RPM motor: R_arm = 1.57 Ohm, L_arm = 3 mH, and back-EMF
+*     ramped linearly to E = 12 - 0.81 * 1.57 = 10.7283 V so the nominal
+*     haul current at 100% duty is 0.81 A.
+*
+* Run:
+*   ngspice -b spice/shore_winch_softstart.cir
+*
+* Pass criterion:
+*   Peak PSU current I_psu_peak < 5.0 A (strictly below OCP trip).
+* -----------------------------------------------------------------------------
+
+.title ShoreLasso Board_Shore_Carrier 12V winch soft-start
+
+* 12.0 V PSU with 50 mOhm source/wiring impedance
+V_psu    psu_int 0 DC 12.0
+R_psu    psu_int bus 0.05
+
+* Bus bulk + HF decoupling, precharged to 12 V to isolate soft-start current
+R_bulk_esr bus cbulk_mid 0.1
+C_bulk     cbulk_mid 0 1000u IC=12
+R_hf_esr   bus chf_mid 10m
+C_hf       chf_mid 0 100n IC=12
+
+* 20 kHz PWM carrier (50 us period) and 0% -> 100% duty ramp over 1.28 s
+V_carrier carrier 0 PULSE(0 1 0 25u 25u 0 50u)
+V_ref     ref 0 PWL(0 0 1.28 1 1.5 1)
+
+* Smooth comparator: gate is high while V(ref) > V(carrier)
+B_pwm gate 0 V = 0.5*(1 + tanh(200*(V(ref) - V(carrier))))
+
+* High-side half-bridge switch (10 mOhm Ron) + low-side freewheel diode
+S_hi  bus motor_in gate 0 SWMOD
+.model SWMOD SW(Ron=0.01 Roff=1e9 Vt=0.5 Vh=0.0)
+D_free 0 motor_in D_FREE
+.model D_FREE D(Is=1e-9 N=1 Rs=0.01)
+
+* Johnson 30 RPM motor: armature R + L + ramped back-EMF
+R_arm  motor_in n_arm  1.57
+L_arm  n_arm    n_bemf 3m
+V_bemf n_bemf   0      PWL(0 0 1.28 10.7283 1.5 10.7283)
+
+* Start with the 12 V bus capacitors precharged; motor stationary at t = 0
+.ic V(bus)=12 V(cbulk_mid)=12 V(chf_mid)=12 V(psu_int)=12
+.tran 0 1.5 0 1u uic
+
+* Measurements
+* Positive current drawn from the 12 V PSU through R_psu = 0.05 Ohm
+.meas tran I_psu_peak   MAX (V(psu_int) - V(bus))/0.05
+.meas tran V_bus_min    MIN V(bus)
+.meas tran V_bus_final  FIND V(bus) AT=1.28
+.meas tran V_bemf_final FIND V(n_bemf) AT=1.28
+
+.end

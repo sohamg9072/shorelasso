@@ -1,0 +1,466 @@
+{
+  "board": "Board_Boat_Carrier",
+  "projectId": "b185d7b007ff5c0dc7f4e649d873f994614219de981ac5b2c1fd29e74c4e5e32",
+  "schematicName": "Schematic8",
+  "schematicUuid": "ba59ffce8274ef06",
+  "pageName": "P1",
+  "pageUuid": "32e487eeeeb52cb6",
+  "pcbName": "PCB8",
+  "boardCount": 2,
+  "erc": {
+    "errorCount": 0,
+    "warningCount": 1,
+    "errors": [],
+    "warnings": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "1e0c0dad150facf2",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "J_BATT_OFF($1I2)"
+          },
+          {
+            "primitiveId": "0574f17b0fb8307a",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "F1_OFF($1I3)"
+          },
+          {
+            "primitiveId": "521ac842daf0910f",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "SW_ESTOP_OFF($1I4)"
+          },
+          {
+            "primitiveId": "1d42294b6e99c930",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "J_ESC_L_PWR_OFF($1I5)"
+          },
+          {
+            "primitiveId": "f19d42f81c1c958c",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "J_ESC_R_PWR_OFF($1I6)"
+          },
+          {
+            "primitiveId": "8b86696822893aee",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "J_BOAT_PWR_IN($1I7)"
+          },
+          {
+            "primitiveId": "d2f88023ca27a4b7",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "C_BOAT_BULK($1I8)"
+          },
+          {
+            "primitiveId": "c7654d13ff31588c",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "C_BOAT_HF($1I9)"
+          },
+          {
+            "primitiveId": "984d92fc19920ba1",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "JP_USB_BOAT($1I10)"
+          },
+          {
+            "primitiveId": "d9e8197c537fd381",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "J_BUCK_B_IN($1I11)"
+          },
+          {
+            "primitiveId": "6f06a12644f56436",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "J_BUCK_B_OUT($1I12)"
+          },
+          {
+            "primitiveId": "2429da65a77f01df",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "R_DIV_TOP($1I13)"
+          },
+          {
+            "primitiveId": "2fddc16ac1ddabad",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "R_DIV_BOT($1I14)"
+          },
+          {
+            "primitiveId": "8c2f28478c4dc5e1",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "C_DIV_FILT($1I15)"
+          },
+          {
+            "primitiveId": "abaf70122bf554d9",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "J_ESP_B_L($1I16)"
+          },
+          {
+            "primitiveId": "a58bbb6d04dc9b02",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "J_ESP_B_R($1I17)"
+          },
+          {
+            "primitiveId": "a55e2b18a8fff385",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "J_ESC_L_SIG($1I18)"
+          },
+          {
+            "primitiveId": "238600f6942b6791",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "J_ESC_R_SIG($1I19)"
+          },
+          {
+            "primitiveId": "86cc678cf2d8b794",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "J_SERVO_DROP($1I20)"
+          },
+          {
+            "primitiveId": "db4565e747f4c7aa",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "C_LVL($1I22)"
+          },
+          {
+            "primitiveId": "5ea108774a8f29e1",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "JP_LED_BYPASS($1I23)"
+          },
+          {
+            "primitiveId": "4806750cc1756b52",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "R_LED_SER($1I24)"
+          },
+          {
+            "primitiveId": "a428444faef07cbc",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "J_LED_BOAT($1I25)"
+          },
+          {
+            "primitiveId": "669356acb919d31b",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "TP_VBAT($1I26)"
+          },
+          {
+            "primitiveId": "a824ef2193e5d168",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "TP_5V_B($1I27)"
+          },
+          {
+            "primitiveId": "773516b45c975578",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "TP_VSENSE($1I28)"
+          },
+          {
+            "primitiveId": "83ec7e5b15c62b3d",
+            "sheet": "32e487eeeeb52cb6",
+            "name": "TP_GND_B($1I29)"
+          }
+        ]
+      }
+    ]
+  },
+  "overall": "PASS",
+  "rows": [
+    {
+      "check": "ERC errors/fatalErrors = 0",
+      "status": "PASS",
+      "expected": "0",
+      "actual": "0",
+      "detail": "[]"
+    },
+    {
+      "check": "ERC warnings listed verbatim",
+      "status": "PASS",
+      "expected": "documented",
+      "actual": "1 warning(s)",
+      "detail": "[{\"type\":\"warn\",\"rule\":\"ATTRMATCHCODE\",\"primitives\":[{\"primitiveId\":\"1e0c0dad150facf2\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"J_BATT_OFF($1I2)\"},{\"primitiveId\":\"0574f17b0fb8307a\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"F1_OFF($1I3)\"},{\"primitiveId\":\"521ac842daf0910f\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"SW_ESTOP_OFF($1I4)\"},{\"primitiveId\":\"1d42294b6e99c930\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"J_ESC_L_PWR_OFF($1I5)\"},{\"primitiveId\":\"f19d42f81c1c958c\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"J_ESC_R_PWR_OFF($1I6)\"},{\"primitiveId\":\"8b86696822893aee\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"J_BOAT_PWR_IN($1I7)\"},{\"primitiveId\":\"d2f88023ca27a4b7\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"C_BOAT_BULK($1I8)\"},{\"primitiveId\":\"c7654d13ff31588c\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"C_BOAT_HF($1I9)\"},{\"primitiveId\":\"984d92fc19920ba1\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"JP_USB_BOAT($1I10)\"},{\"primitiveId\":\"d9e8197c537fd381\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"J_BUCK_B_IN($1I11)\"},{\"primitiveId\":\"6f06a12644f56436\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"J_BUCK_B_OUT($1I12)\"},{\"primitiveId\":\"2429da65a77f01df\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"R_DIV_TOP($1I13)\"},{\"primitiveId\":\"2fddc16ac1ddabad\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"R_DIV_BOT($1I14)\"},{\"primitiveId\":\"8c2f28478c4dc5e1\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"C_DIV_FILT($1I15)\"},{\"primitiveId\":\"abaf70122bf554d9\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"J_ESP_B_L($1I16)\"},{\"primitiveId\":\"a58bbb6d04dc9b02\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"J_ESP_B_R($1I17)\"},{\"primitiveId\":\"a55e2b18a8fff385\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"J_ESC_L_SIG($1I18)\"},{\"primitiveId\":\"238600f6942b6791\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"J_ESC_R_SIG($1I19)\"},{\"primitiveId\":\"86cc678cf2d8b794\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"J_SERVO_DROP($1I20)\"},{\"primitiveId\":\"db4565e747f4c7aa\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"C_LVL($1I22)\"},{\"primitiveId\":\"5ea108774a8f29e1\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"JP_LED_BYPASS($1I23)\"},{\"primitiveId\":\"4806750cc1756b52\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"R_LED_SER($1I24)\"},{\"primitiveId\":\"a428444faef07cbc\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"J_LED_BOAT($1I25)\"},{\"primitiveId\":\"669356acb919d31b\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"TP_VBAT($1I26)\"},{\"primitiveId\":\"a824ef2193e5d168\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"TP_5V_B($1I27)\"},{\"primitiveId\":\"773516b45c975578\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"TP_VSENSE($1I28)\"},{\"primitiveId\":\"83ec7e5b15c62b3d\",\"sheet\":\"32e487eeeeb52cb6\",\"name\":\"TP_GND_B($1I29)\"}]}]"
+    },
+    {
+      "check": "Project has 2 boards; Board_Boat_Carrier linked to schematic/page/PCB",
+      "status": "PASS",
+      "expected": "2 boards + linked schematic/page/PCB",
+      "actual": "2 boards; sch=Schematic8 page=P1 pcb=PCB8",
+      "detail": ""
+    },
+    {
+      "check": "JLCEDA PCB netlist contains exactly the 23 placed PCB components",
+      "status": "PASS",
+      "expected": "23 designators",
+      "actual": "23 designators",
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "Net VBAT_BUS exact pin membership",
+      "status": "PASS",
+      "expected": "J_BOAT_PWR_IN.1,J_BUCK_B_IN.1,R_DIV_TOP.1,TP_VBAT.1",
+      "actual": "J_BOAT_PWR_IN.1,J_BUCK_B_IN.1,R_DIV_TOP.1,TP_VBAT.1",
+      "detail": "expected 4 pins; actual 4 pins"
+    },
+    {
+      "check": "Net GND_BOAT exact pin membership",
+      "status": "PASS",
+      "expected": "C_BOAT_BULK.2,C_BOAT_HF.2,C_DIV_FILT.2,C_LVL.2,J_BOAT_PWR_IN.2,J_BUCK_B_IN.2,J_BUCK_B_OUT.2,J_ESC_L_SIG.3,J_ESC_R_SIG.3,J_ESP_B_L.14,J_ESP_B_R.1,J_ESP_B_R.7,J_LED_BOAT.3,J_SERVO_DROP.3,R_DIV_BOT.2,TP_GND_B.1,U_LED_LVL.1,U_LED_LVL.3",
+      "actual": "C_BOAT_BULK.2,C_BOAT_HF.2,C_DIV_FILT.2,C_LVL.2,J_BOAT_PWR_IN.2,J_BUCK_B_IN.2,J_BUCK_B_OUT.2,J_ESC_L_SIG.3,J_ESC_R_SIG.3,J_ESP_B_L.14,J_ESP_B_R.1,J_ESP_B_R.7,J_LED_BOAT.3,J_SERVO_DROP.3,R_DIV_BOT.2,TP_GND_B.1,U_LED_LVL.1,U_LED_LVL.3",
+      "detail": "expected 18 pins; actual 18 pins"
+    },
+    {
+      "check": "Net 5V_BOAT exact pin membership",
+      "status": "PASS",
+      "expected": "C_BOAT_BULK.1,C_BOAT_HF.1,C_LVL.1,JP_USB_BOAT.1,J_BUCK_B_OUT.1,J_LED_BOAT.1,J_SERVO_DROP.2,TP_5V_B.1,U_LED_LVL.5",
+      "actual": "C_BOAT_BULK.1,C_BOAT_HF.1,C_LVL.1,JP_USB_BOAT.1,J_BUCK_B_OUT.1,J_LED_BOAT.1,J_SERVO_DROP.2,TP_5V_B.1,U_LED_LVL.5",
+      "detail": "expected 9 pins; actual 9 pins"
+    },
+    {
+      "check": "Net ESP_BOAT_VIN exact pin membership",
+      "status": "PASS",
+      "expected": "JP_USB_BOAT.2,J_ESP_B_L.19",
+      "actual": "JP_USB_BOAT.2,J_ESP_B_L.19",
+      "detail": "expected 2 pins; actual 2 pins"
+    },
+    {
+      "check": "Net VSENSE_3S exact pin membership",
+      "status": "PASS",
+      "expected": "C_DIV_FILT.1,J_ESP_B_L.5,R_DIV_BOT.1,R_DIV_TOP.2,TP_VSENSE.1",
+      "actual": "C_DIV_FILT.1,J_ESP_B_L.5,R_DIV_BOT.1,R_DIV_TOP.2,TP_VSENSE.1",
+      "detail": "expected 5 pins; actual 5 pins"
+    },
+    {
+      "check": "Net LED_SIG_3V3 exact pin membership",
+      "status": "PASS",
+      "expected": "JP_LED_BYPASS.1,J_ESP_B_R.2,U_LED_LVL.2",
+      "actual": "JP_LED_BYPASS.1,J_ESP_B_R.2,U_LED_LVL.2",
+      "detail": "expected 3 pins; actual 3 pins"
+    },
+    {
+      "check": "Net SERVO_DROP_SIG exact pin membership",
+      "status": "PASS",
+      "expected": "J_ESP_B_R.6,J_SERVO_DROP.1",
+      "actual": "J_ESP_B_R.6,J_SERVO_DROP.1",
+      "detail": "expected 2 pins; actual 2 pins"
+    },
+    {
+      "check": "Net ESC_R_SIG exact pin membership",
+      "status": "PASS",
+      "expected": "J_ESC_R_SIG.1,J_ESP_B_R.8",
+      "actual": "J_ESC_R_SIG.1,J_ESP_B_R.8",
+      "detail": "expected 2 pins; actual 2 pins"
+    },
+    {
+      "check": "Net ESC_L_SIG exact pin membership",
+      "status": "PASS",
+      "expected": "J_ESC_L_SIG.1,J_ESP_B_R.9",
+      "actual": "J_ESC_L_SIG.1,J_ESP_B_R.9",
+      "detail": "expected 2 pins; actual 2 pins"
+    },
+    {
+      "check": "Net LED_SIG_5V exact pin membership",
+      "status": "PASS",
+      "expected": "JP_LED_BYPASS.2,R_LED_SER.1,U_LED_LVL.4",
+      "actual": "JP_LED_BYPASS.2,R_LED_SER.1,U_LED_LVL.4",
+      "detail": "expected 3 pins; actual 3 pins"
+    },
+    {
+      "check": "Net LED_DIN exact pin membership",
+      "status": "PASS",
+      "expected": "J_LED_BOAT.2,R_LED_SER.2",
+      "actual": "J_LED_BOAT.2,R_LED_SER.2",
+      "detail": "expected 2 pins; actual 2 pins"
+    },
+    {
+      "check": "C_BOAT_BULK / C_BOAT_HF across 5V_BOAT/GND_BOAT (pin1=5V_BOAT, pin2=GND_BOAT; none on VBAT_BUS)",
+      "status": "PASS",
+      "expected": "C_BOAT_BULK.1=5V_BOAT, .2=GND_BOAT; C_BOAT_HF.1=5V_BOAT, .2=GND_BOAT",
+      "actual": "4/4 exact",
+      "detail": "VBAT_BUS=[\"J_BOAT_PWR_IN.1\",\"J_BUCK_B_IN.1\",\"R_DIV_TOP.1\",\"TP_VBAT.1\"]"
+    },
+    {
+      "check": "All PCB component pins match expected net/NC map",
+      "status": "PASS",
+      "expected": "0 mismatches",
+      "actual": "0 mismatches",
+      "detail": ""
+    },
+    {
+      "check": "J_ESP_B_L exact 19-pin map (5=VSENSE_3S, 14=GND_BOAT, 19=ESP_BOAT_VIN, all others NC)",
+      "status": "PASS",
+      "expected": "{\"1\":\"\",\"2\":\"\",\"3\":\"\",\"4\":\"\",\"5\":\"VSENSE_3S\",\"6\":\"\",\"7\":\"\",\"8\":\"\",\"9\":\"\",\"10\":\"\",\"11\":\"\",\"12\":\"\",\"13\":\"\",\"14\":\"GND_BOAT\",\"15\":\"\",\"16\":\"\",\"17\":\"\",\"18\":\"\",\"19\":\"ESP_BOAT_VIN\"}",
+      "actual": "{\"1\":\"\",\"2\":\"\",\"3\":\"\",\"4\":\"\",\"5\":\"VSENSE_3S\",\"6\":\"\",\"7\":\"\",\"8\":\"\",\"9\":\"\",\"10\":\"\",\"11\":\"\",\"12\":\"\",\"13\":\"\",\"14\":\"GND_BOAT\",\"15\":\"\",\"16\":\"\",\"17\":\"\",\"18\":\"\",\"19\":\"ESP_BOAT_VIN\"}",
+      "detail": ""
+    },
+    {
+      "check": "J_ESP_B_R exact 19-pin map (1=GND,2=LED_SIG_3V3,6=SERVO_DROP_SIG,7=GND,8=ESC_R_SIG,9=ESC_L_SIG, all others NC)",
+      "status": "PASS",
+      "expected": "{\"1\":\"GND_BOAT\",\"2\":\"LED_SIG_3V3\",\"3\":\"\",\"4\":\"\",\"5\":\"\",\"6\":\"SERVO_DROP_SIG\",\"7\":\"GND_BOAT\",\"8\":\"ESC_R_SIG\",\"9\":\"ESC_L_SIG\",\"10\":\"\",\"11\":\"\",\"12\":\"\",\"13\":\"\",\"14\":\"\",\"15\":\"\",\"16\":\"\",\"17\":\"\",\"18\":\"\",\"19\":\"\"}",
+      "actual": "{\"1\":\"GND_BOAT\",\"2\":\"LED_SIG_3V3\",\"3\":\"\",\"4\":\"\",\"5\":\"\",\"6\":\"SERVO_DROP_SIG\",\"7\":\"GND_BOAT\",\"8\":\"ESC_R_SIG\",\"9\":\"ESC_L_SIG\",\"10\":\"\",\"11\":\"\",\"12\":\"\",\"13\":\"\",\"14\":\"\",\"15\":\"\",\"16\":\"\",\"17\":\"\",\"18\":\"\",\"19\":\"\"}",
+      "detail": ""
+    },
+    {
+      "check": "Zero nets on ESP32 strapping pins (IO0,2,5,12,15)",
+      "status": "PASS",
+      "expected": "all NC",
+      "actual": "all NC",
+      "detail": ""
+    },
+    {
+      "check": "Zero nets on ESP32 flash pins (IO6-11)",
+      "status": "PASS",
+      "expected": "all NC",
+      "actual": "all NC",
+      "detail": ""
+    },
+    {
+      "check": "J_ESC_L_SIG.2 and J_ESC_R_SIG.2 are NC (BEC red wire NC)",
+      "status": "PASS",
+      "expected": "both NC",
+      "actual": "J_ESC_L_SIG.2=NC, J_ESC_R_SIG.2=NC",
+      "detail": ""
+    },
+    {
+      "check": "ESP_BOAT_VIN reaches 5V_BOAT only via JP_USB_BOAT (pin1=5V_BOAT, pin2=ESP_BOAT_VIN)",
+      "status": "PASS",
+      "expected": "JP_USB_BOAT bridges 5V_BOAT -> ESP_BOAT_VIN; no direct 5V on ESP pin19",
+      "actual": "ESP_BOAT_VIN pins=[\"JP_USB_BOAT.2\",\"J_ESP_B_L.19\"]; ESP19=ESP_BOAT_VIN",
+      "detail": ""
+    },
+    {
+      "check": "Single carrier ground GND_BOAT (no GND_SHORE/GND/PGND/etc)",
+      "status": "PASS",
+      "expected": "['GND_BOAT']",
+      "actual": "[\"GND_BOAT\"]",
+      "detail": ""
+    },
+    {
+      "check": "No unexpected PCB nets (exact 11-net set)",
+      "status": "PASS",
+      "expected": "[\"5V_BOAT\",\"ESC_L_SIG\",\"ESC_R_SIG\",\"ESP_BOAT_VIN\",\"GND_BOAT\",\"LED_DIN\",\"LED_SIG_3V3\",\"LED_SIG_5V\",\"SERVO_DROP_SIG\",\"VBAT_BUS\",\"VSENSE_3S\"]",
+      "actual": "[\"5V_BOAT\",\"ESC_L_SIG\",\"ESC_R_SIG\",\"ESP_BOAT_VIN\",\"GND_BOAT\",\"LED_DIN\",\"LED_SIG_3V3\",\"LED_SIG_5V\",\"SERVO_DROP_SIG\",\"VBAT_BUS\",\"VSENSE_3S\"]",
+      "detail": ""
+    },
+    {
+      "check": "No 14 AWG high-current nets merged into logic rails; VBAT_RAW/VBAT_FUSED absent from PCB netlist",
+      "status": "PASS",
+      "expected": "no merged pins; VBAT_RAW/VBAT_FUSED off-board only",
+      "actual": "merged=[]; pcbRaw=[]",
+      "detail": ""
+    },
+    {
+      "check": "Off-board 5 harness items have DNP=yes and Convert to PCB=no",
+      "status": "PASS",
+      "expected": "5/5 DNP=yes, Convert to PCB=no",
+      "actual": "5/5 OK",
+      "detail": ""
+    },
+    {
+      "check": "JP_LED_BYPASS is DNP=yes (optional bypass, footprint retained)",
+      "status": "PASS",
+      "expected": "DNP=yes, Convert to PCB=yes",
+      "actual": "DNP=yes, Convert to PCB=yes",
+      "detail": ""
+    },
+    {
+      "check": "Off-board zone is a dashed rectangle enclosing all 5 off-board items",
+      "status": "PASS",
+      "expected": "dashed (lineType=1) box around 5 items",
+      "actual": "rect 25,775 275x550 lineType=1",
+      "detail": ""
+    },
+    {
+      "check": "Off-board zone label exact text present",
+      "status": "PASS",
+      "expected": "OFF-BOARD 14 AWG HARNESS (DNP / Exclude from PCB)",
+      "actual": "present=true",
+      "detail": ""
+    },
+    {
+      "check": "Star-splice + 15 A fuse notes present",
+      "status": "PASS",
+      "expected": "star-splice note + 15 A fuse note",
+      "actual": "checked",
+      "detail": ""
+    },
+    {
+      "check": "LM2596 module dashed box + label present",
+      "status": "PASS",
+      "expected": "dashed box + LM2596 label",
+      "actual": "checked",
+      "detail": ""
+    },
+    {
+      "check": "Canopy envelope note (PCB <= 75 x 55 mm) present",
+      "status": "PASS",
+      "expected": "PCB <= 75 x 55 mm note",
+      "actual": "checked",
+      "detail": ""
+    },
+    {
+      "check": "Bold BEC red wire NC / do not connect notes present (2x)",
+      "status": "PASS",
+      "expected": "2 notes",
+      "actual": "2",
+      "detail": ""
+    },
+    {
+      "check": "Schematic net-label inventory matches all 62 pin labels (incl. off-board DNP items)",
+      "status": "PASS",
+      "expected": "{\"VBAT_RAW\":2,\"VBAT_FUSED\":2,\"VBAT_BUS\":7,\"GND_BOAT\":21,\"5V_BOAT\":9,\"ESP_BOAT_VIN\":2,\"VSENSE_3S\":5,\"LED_SIG_3V3\":3,\"SERVO_DROP_SIG\":2,\"ESC_R_SIG\":2,\"ESC_L_SIG\":2,\"LED_SIG_5V\":3,\"LED_DIN\":2}",
+      "actual": "{\"VBAT_RAW\":2,\"GND_BOAT\":21,\"VBAT_FUSED\":2,\"VBAT_BUS\":7,\"5V_BOAT\":9,\"ESP_BOAT_VIN\":2,\"VSENSE_3S\":5,\"LED_SIG_3V3\":3,\"SERVO_DROP_SIG\":2,\"ESC_R_SIG\":2,\"ESC_L_SIG\":2,\"LED_SIG_5V\":3,\"LED_DIN\":2}",
+      "detail": ""
+    },
+    {
+      "check": "Key component values present (caps/resistors/level-shifter/DNP bypass)",
+      "status": "PASS",
+      "expected": "{\"C_BOAT_BULK\":\"1000uF 25V\",\"C_BOAT_HF\":\"100nF 50V\",\"R_DIV_TOP\":\"100k 1%\",\"R_DIV_BOT\":\"27k 1%\",\"C_DIV_FILT\":\"100nF 50V\",\"C_LVL\":\"100nF 50V\",\"R_LED_SER\":\"330R 1%\",\"U_LED_LVL\":\"SN74AHCT1G125DBVR\",\"JP_LED_BYPASS\":\"BYPASS 3V3->5V DNP\"}",
+      "actual": "all match",
+      "detail": ""
+    },
+    {
+      "check": "CSV BOM marks all DNP components (5 off-board + JP_LED_BYPASS) with DNP=YES",
+      "status": "PASS",
+      "expected": "J_BATT_OFF,F1_OFF,SW_ESTOP_OFF,J_ESC_L_PWR_OFF,J_ESC_R_PWR_OFF,JP_LED_BYPASS",
+      "actual": "marked=F1_OFF,JP_LED_BYPASS,J_BATT_OFF,J_ESC_L_PWR_OFF,J_ESC_R_PWR_OFF,SW_ESTOP_OFF",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "CSV BOM marks all 5 off-board items Exclude from PCB=YES",
+      "status": "PASS",
+      "expected": "J_BATT_OFF,F1_OFF,SW_ESTOP_OFF,J_ESC_L_PWR_OFF,J_ESC_R_PWR_OFF",
+      "actual": "marked=F1_OFF,J_BATT_OFF,J_ESC_L_PWR_OFF,J_ESC_R_PWR_OFF,SW_ESTOP_OFF",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "Exports saved: PNG, PDF, Netlist, Netlist_JLCEDA, CSV BOM",
+      "status": "PASS",
+      "expected": "all saved=true",
+      "actual": "{\"png\":true,\"pdf\":true,\"netlist\":true,\"netlistJlc\":true,\"bom\":true}",
+      "detail": ""
+    }
+  ],
+  "exports": {
+    "png": {
+      "path": "/home/soham-gupta/git_repos/shorelasso/exports/Board_Boat_Carrier/Board_Boat_Carrier_Schematic.png",
+      "saved": true,
+      "fileName": "ShoreLasso_Board_Boat_Carrier_Schematic.png",
+      "size": 1402265
+    },
+    "pdf": {
+      "path": "/home/soham-gupta/git_repos/shorelasso/exports/Board_Boat_Carrier/Board_Boat_Carrier_Schematic.pdf",
+      "saved": true,
+      "fileName": "ShoreLasso_Board_Boat_Carrier_Schematic.pdf",
+      "size": 91929,
+      "error": null
+    },
+    "netlist": {
+      "path": "/home/soham-gupta/git_repos/shorelasso/exports/Board_Boat_Carrier/Board_Boat_Carrier_Netlist.net",
+      "saved": true,
+      "fileName": "ShoreLasso_Board_Boat_Carrier_Netlist.net",
+      "size": 32555
+    },
+    "netlistJlc": {
+      "path": "/home/soham-gupta/git_repos/shorelasso/exports/Board_Boat_Carrier/Board_Boat_Carrier_Netlist_JLCEDA.json",
+      "saved": true,
+      "size": 78591
+    },
+    "bom": {
+      "path": "/home/soham-gupta/git_repos/shorelasso/exports/Board_Boat_Carrier/Board_Boat_Carrier_BOM.csv",
+      "saved": true,
+      "size": 2781,
+      "rows": 26
+    }
+  }
+}

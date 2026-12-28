@@ -1,0 +1,56 @@
+* ShoreLasso Board_Boat_Carrier -- 5V_BOAT brownout verification
+* -----------------------------------------------------------------------------
+* Purpose:
+*   Verify the Board_Boat_Carrier 5 V rail (LM2596 buck -> 1000 uF bulk ||
+*   100 nF HF) remains above the ESP32 regulator dropout (4.4 V) and meets the
+*   >= 4.75 V target during a 200 ms, 850 mA MG90S servo surge on top of the
+*   160 mA ESP32 baseline load.
+*
+* Model:
+*   - Ideal 5.00 V buck setpoint behind 50 mOhm source impedance.
+*   - 1000 uF bulk capacitor with 0.1 Ohm ESR.
+*   - 100 nF HF bypass with 10 mOhm ESR.
+*   - Total load current: 160 mA baseline + 850 mA servo pulse = 1.01 A.
+*
+* Run:
+*   ngspice -b spice/boat_5v_brownout.cir
+*
+* Pass criterion:
+*   V_min >= 4.75 V during the servo surge (hard dropout floor: 4.4 V).
+* -----------------------------------------------------------------------------
+
+.title ShoreLasso Board_Boat_Carrier 5V_BOAT MG90S surge
+
+* 5.00 V buck output with 50 mOhm source impedance
+V_src   src 0 DC 5.00
+R_src   src vbus 50m
+
+* 1000 uF bulk capacitor with 0.1 Ohm ESR
+R_bulk_esr  vbus cbulk_mid 0.1
+C_bulk      cbulk_mid 0 1000u
+
+* 100 nF high-frequency bypass with 10 mOhm ESR
+R_hf_esr    vbus chf_mid 10m
+C_hf        chf_mid 0 100n
+
+* Load current: 160 mA ESP32 baseline + 850 mA MG90S servo pulse for 200 ms.
+* (Total 1.01 A from 10 ms to 210 ms.)
+I_load vbus 0 PWL(
++ 0        160m
++ 10m      160m
++ 10.001m  1.01
++ 210m     1.01
++ 210.001m 160m
++ 300m     160m
++ )
+
+* Transient analysis with 1 us maximum step
+.tran 0 300m 0 1u
+
+* Measurements
+.meas tran V_out_pre   FIND V(vbus) AT=9m
+.meas tran V_min       MIN  V(vbus) FROM=10m TO=210m
+.meas tran V_out_post  FIND V(vbus) AT=299m
+.meas tran V_drop_max  MIN  V(vbus)
+
+.end

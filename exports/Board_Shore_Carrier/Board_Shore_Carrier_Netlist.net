@@ -1,0 +1,2249 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+J_SHORE_12V
+FOOTPRINT
+CONN-TH_P5.08_KF128-5.08-2P
+PARTTYPE
+KF128-5.08-2P-AA
+DESCRIPTION
+Number of Positions or Pins:1x2P Pitch:5.08mm Color:Green Mounting Type:Through Hole Number of Pins:2P Number of Rows:1 Number of PINs Per Row:2 Screw Specification:M2.5 Current Rating:24A Voltage Rating (Max):250V Wire Gauge - AWG:12~22 Wire Gauge - mm2:
+Component Kind
+Standard
+Device
+KF128-5.08-2P-AA
+PCB Layer
+Default
+Symbol
+KF128-5.08-2P
+Designator
+J_SHORE_12V
+Unique ID
+gge3
+LCSC Part Name
+1x2P 5.08mm 直插 排数:1 每排P数:2
+Supplier Part
+C474952
+Manufacturer
+KEFA(科发)
+Manufacturer Part
+KF128-5.08-2P-AA
+Supplier Footprint
+插件,P=5.08mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/KF128-5.08-2P-AA/481570.html
+Supplier
+LCSC
+3D Model Title
+CONN-TH_P5.08_KF128-5.08-2P
+Number of Positions or Pins
+1x2P
+Pitch
+5.08mm
+Color
+Green
+Mounting Type
+Through Hole
+Number of Pins
+2P
+Number of Rows
+1
+Number of PINs Per Row
+2
+Screw Specification
+M2.5
+Current Rating
+24A
+Voltage Rating (Max)
+250V
+Wire Gauge - AWG
+12~22
+Wire Gauge - mm2
+2.5
+Operating Temperature
+-40℃~+105℃
+Height Above Board
+14.1mm
+Name
+12V_SHORE / GND_SHORE 2P
+Description
+Number of Positions or Pins:1x2P Pitch:5.08mm Color:Green Mounting Type:Through Hole Number of Pins:2P Number of Rows:1 Number of PINs Per Row:2 Screw Specification:M2.5 Current Rating:24A Voltage Rating (Max):250V Wire Gauge - AWG:12~22 Wire Gauge - mm2:
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+
+*
+]
+[
+DESIGNATOR
+C_BTS_BULK
+FOOTPRINT
+CAP-TH_BD10.0-P5.00-D1.0-FD
+PARTTYPE
+EEUFR1E102
+DESCRIPTION
+Capacitance:1000uF Tolerance:±20% Tolerance:±20% Voltage Rating:25V Ripple Current:2.18A@100kHz Equivalent Series Resistance(ESR):20mΩ@100kHz Pin Spacing:5mm Diameter:10mm Height - Seated (Max):20mm Lifetime:10000hrs@105℃ Operating Temperature:-40℃~+105℃ 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+EEUFR1E102
+PCB Layer
+Default
+Symbol
+EEUFR1E102
+Designator
+C_BTS_BULK
+Supplier
+LCSC
+Supplier Part
+C407888
+Manufacturer
+PANASONIC(松下)
+Manufacturer Part
+EEUFR1E102
+Value
+1000uF
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge4
+LCSC Part Name
+1000uF ±20% 25V
+Supplier Footprint
+插件,D10xL20mm
+Datasheet
+https://item.szlcsc.com/datasheet/EEUFR1E102/396917.html
+3D Model Title
+CAP-TH_D10.0-H16.0-P5.00
+Tolerance
+±20%
+Voltage Rating
+25V
+Ripple Current
+2.18A@100kHz
+Equivalent Series Resistance(ESR)
+20mΩ@100kHz
+Pin Spacing
+5mm
+Diameter
+10mm
+Height - Seated (Max)
+20mm
+Lifetime
+10000hrs@105℃
+Operating Temperature
+-40℃~+105℃
+Polarity type
+Polarized
+Name
+1000uF 25V
+Description
+Capacitance:1000uF Tolerance:±20% Tolerance:±20% Voltage Rating:25V Ripple Current:2.18A@100kHz Equivalent Series Resistance(ESR):20mΩ@100kHz Pin Spacing:5mm Diameter:10mm Height - Seated (Max):20mm Lifetime:10000hrs@105℃ Operating Temperature:-40℃~+105℃ 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_BTS_HF
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603KRX7R9BB104
+DESCRIPTION
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CC0603KRX7R9BB104
+PCB Layer
+Default
+Name
+100nF 50V
+Designator
+C_BTS_HF
+Symbol
+CC0603KRX7R9BB104
+Unique ID
+gge5
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C14663
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+CC0603KRX7R9BB104
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Description
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J_BTS_PWR
+FOOTPRINT
+CONN-TH_P5.08_KF128-5.08-2P
+PARTTYPE
+KF128-5.08-2P-AA
+DESCRIPTION
+Number of Positions or Pins:1x2P Pitch:5.08mm Color:Green Mounting Type:Through Hole Number of Pins:2P Number of Rows:1 Number of PINs Per Row:2 Screw Specification:M2.5 Current Rating:24A Voltage Rating (Max):250V Wire Gauge - AWG:12~22 Wire Gauge - mm2:
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+KF128-5.08-2P-AA
+PCB Layer
+Default
+Symbol
+KF128-5.08-2P
+Designator
+J_BTS_PWR
+Unique ID
+gge6
+LCSC Part Name
+1x2P 5.08mm 直插 排数:1 每排P数:2
+Supplier Part
+C474952
+Manufacturer
+KEFA(科发)
+Manufacturer Part
+KF128-5.08-2P-AA
+Supplier Footprint
+插件,P=5.08mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/KF128-5.08-2P-AA/481570.html
+Supplier
+LCSC
+3D Model Title
+CONN-TH_P5.08_KF128-5.08-2P
+Number of Positions or Pins
+1x2P
+Pitch
+5.08mm
+Color
+Green
+Mounting Type
+Through Hole
+Number of Pins
+2P
+Number of Rows
+1
+Number of PINs Per Row
+2
+Screw Specification
+M2.5
+Current Rating
+24A
+Voltage Rating (Max)
+250V
+Wire Gauge - AWG
+12~22
+Wire Gauge - mm2
+2.5
+Operating Temperature
+-40℃~+105℃
+Height Above Board
+14.1mm
+Name
+BTS7960 12V / GND 2P
+Description
+Number of Positions or Pins:1x2P Pitch:5.08mm Color:Green Mounting Type:Through Hole Number of Pins:2P Number of Rows:1 Number of PINs Per Row:2 Screw Specification:M2.5 Current Rating:24A Voltage Rating (Max):250V Wire Gauge - AWG:12~22 Wire Gauge - mm2:
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J_BUCK_S_IN
+FOOTPRINT
+CONN-TH_P5.08_KF128-5.08-2P
+PARTTYPE
+KF128-5.08-2P-AA
+DESCRIPTION
+Number of Positions or Pins:1x2P Pitch:5.08mm Color:Green Mounting Type:Through Hole Number of Pins:2P Number of Rows:1 Number of PINs Per Row:2 Screw Specification:M2.5 Current Rating:24A Voltage Rating (Max):250V Wire Gauge - AWG:12~22 Wire Gauge - mm2:
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+KF128-5.08-2P-AA
+PCB Layer
+Default
+Symbol
+KF128-5.08-2P
+Designator
+J_BUCK_S_IN
+Unique ID
+gge7
+LCSC Part Name
+1x2P 5.08mm 直插 排数:1 每排P数:2
+Supplier Part
+C474952
+Manufacturer
+KEFA(科发)
+Manufacturer Part
+KF128-5.08-2P-AA
+Supplier Footprint
+插件,P=5.08mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/KF128-5.08-2P-AA/481570.html
+Supplier
+LCSC
+3D Model Title
+CONN-TH_P5.08_KF128-5.08-2P
+Number of Positions or Pins
+1x2P
+Pitch
+5.08mm
+Color
+Green
+Mounting Type
+Through Hole
+Number of Pins
+2P
+Number of Rows
+1
+Number of PINs Per Row
+2
+Screw Specification
+M2.5
+Current Rating
+24A
+Voltage Rating (Max)
+250V
+Wire Gauge - AWG
+12~22
+Wire Gauge - mm2
+2.5
+Operating Temperature
+-40℃~+105℃
+Height Above Board
+14.1mm
+Name
+BUCK IN+ / IN- 12V
+Description
+Number of Positions or Pins:1x2P Pitch:5.08mm Color:Green Mounting Type:Through Hole Number of Pins:2P Number of Rows:1 Number of PINs Per Row:2 Screw Specification:M2.5 Current Rating:24A Voltage Rating (Max):250V Wire Gauge - AWG:12~22 Wire Gauge - mm2:
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J_BUCK_S_OUT
+FOOTPRINT
+CONN-TH_P5.08_KF128-5.08-2P
+PARTTYPE
+KF128-5.08-2P-AA
+DESCRIPTION
+Number of Positions or Pins:1x2P Pitch:5.08mm Color:Green Mounting Type:Through Hole Number of Pins:2P Number of Rows:1 Number of PINs Per Row:2 Screw Specification:M2.5 Current Rating:24A Voltage Rating (Max):250V Wire Gauge - AWG:12~22 Wire Gauge - mm2:
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+KF128-5.08-2P-AA
+PCB Layer
+Default
+Symbol
+KF128-5.08-2P
+Designator
+J_BUCK_S_OUT
+Unique ID
+gge8
+LCSC Part Name
+1x2P 5.08mm 直插 排数:1 每排P数:2
+Supplier Part
+C474952
+Manufacturer
+KEFA(科发)
+Manufacturer Part
+KF128-5.08-2P-AA
+Supplier Footprint
+插件,P=5.08mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/KF128-5.08-2P-AA/481570.html
+Supplier
+LCSC
+3D Model Title
+CONN-TH_P5.08_KF128-5.08-2P
+Number of Positions or Pins
+1x2P
+Pitch
+5.08mm
+Color
+Green
+Mounting Type
+Through Hole
+Number of Pins
+2P
+Number of Rows
+1
+Number of PINs Per Row
+2
+Screw Specification
+M2.5
+Current Rating
+24A
+Voltage Rating (Max)
+250V
+Wire Gauge - AWG
+12~22
+Wire Gauge - mm2
+2.5
+Operating Temperature
+-40℃~+105℃
+Height Above Board
+14.1mm
+Name
+BUCK OUT+ / OUT- 5V
+Description
+Number of Positions or Pins:1x2P Pitch:5.08mm Color:Green Mounting Type:Through Hole Number of Pins:2P Number of Rows:1 Number of PINs Per Row:2 Screw Specification:M2.5 Current Rating:24A Voltage Rating (Max):250V Wire Gauge - AWG:12~22 Wire Gauge - mm2:
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_SHORE_BULK
+FOOTPRINT
+CAP-TH_BD10.0-P5.00-D1.0-FD
+PARTTYPE
+EEUFR1E102
+DESCRIPTION
+Capacitance:1000uF Tolerance:±20% Tolerance:±20% Voltage Rating:25V Ripple Current:2.18A@100kHz Equivalent Series Resistance(ESR):20mΩ@100kHz Pin Spacing:5mm Diameter:10mm Height - Seated (Max):20mm Lifetime:10000hrs@105℃ Operating Temperature:-40℃~+105℃ 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+EEUFR1E102
+PCB Layer
+Default
+Symbol
+EEUFR1E102
+Designator
+C_SHORE_BULK
+Supplier
+LCSC
+Supplier Part
+C407888
+Manufacturer
+PANASONIC(松下)
+Manufacturer Part
+EEUFR1E102
+Value
+1000uF
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge9
+LCSC Part Name
+1000uF ±20% 25V
+Supplier Footprint
+插件,D10xL20mm
+Datasheet
+https://item.szlcsc.com/datasheet/EEUFR1E102/396917.html
+3D Model Title
+CAP-TH_D10.0-H16.0-P5.00
+Tolerance
+±20%
+Voltage Rating
+25V
+Ripple Current
+2.18A@100kHz
+Equivalent Series Resistance(ESR)
+20mΩ@100kHz
+Pin Spacing
+5mm
+Diameter
+10mm
+Height - Seated (Max)
+20mm
+Lifetime
+10000hrs@105℃
+Operating Temperature
+-40℃~+105℃
+Polarity type
+Polarized
+Name
+1000uF 25V
+Description
+Capacitance:1000uF Tolerance:±20% Tolerance:±20% Voltage Rating:25V Ripple Current:2.18A@100kHz Equivalent Series Resistance(ESR):20mΩ@100kHz Pin Spacing:5mm Diameter:10mm Height - Seated (Max):20mm Lifetime:10000hrs@105℃ Operating Temperature:-40℃~+105℃ 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_SHORE_HF
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603KRX7R9BB104
+DESCRIPTION
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CC0603KRX7R9BB104
+PCB Layer
+Default
+Name
+100nF 50V
+Designator
+C_SHORE_HF
+Symbol
+CC0603KRX7R9BB104
+Unique ID
+gge10
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C14663
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+CC0603KRX7R9BB104
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Description
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+JP_USB_SHORE
+FOOTPRINT
+HDR-TH_2P-P2.54-V-M
+PARTTYPE
+PZ254V-11-02P
+DESCRIPTION
+Pin Structure:1x2P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square pin Mounting Type:Through Hole Number of Rows:1 Number of Pins:2P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6.1mm Insulation Height:2.5mm Length of End C
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+PZ254V-11-02P
+PCB Layer
+Default
+Symbol
+PZ254V-11-02P
+Designator
+JP_USB_SHORE
+Unique ID
+gge11
+LCSC Part Name
+1x2P 间距:2.54mm 方针 直插
+Supplier Part
+C492401
+Manufacturer
+XFCN(兴飞)
+Manufacturer Part
+PZ254V-11-02P
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/PZ254V-11-02P/502957.html
+Supplier
+LCSC
+3D Model Title
+HDR2.54-M-LI-1X2P
+Pin Structure
+1x2P
+Pitch
+2.54mm
+Row Spacing
+-
+Circluar Pins/Square Pins
+Square pin
+Mounting Type
+Through Hole
+Number of Rows
+1
+Number of Pins
+2P
+Current Rating
+3A
+Voltage Rating (Max)
+250V
+Length of Mating Pin
+6.1mm
+Insulation Height
+2.5mm
+Length of End Connection Pin
+3mm
+Contact Material
+Brass
+Contact Plating
+Gold
+Operating Temperature
+-40℃~+105℃
+Color
+Black
+Name
+5V_SHORE / ESP_SHORE_VIN
+Description
+Pin Structure:1x2P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square pin Mounting Type:Through Hole Number of Rows:1 Number of Pins:2P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6.1mm Insulation Height:2.5mm Length of End C
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J_ESP_S_L
+FOOTPRINT
+HDR-TH_19P-P2.54-V-F
+PARTTYPE
+XDM254-1-19-Z-8.5-G0
+DESCRIPTION
+Holes Structure:1x19P Pitch:2.54mm Circular Hole / Square Hole:Square Hole Mounting Type:Through Hole Number of Rows:1 Number of Positions:19P Current Rating:3A Holes Direction:Top Insulation Height:8.5mm Contact Material:Copper Alloy Operating Temperatur
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+XDM254-1-19-Z-8.5-G0
+PCB Layer
+Default
+Symbol
+XDM254-1-19-Z-8.5-G0
+Designator
+J_ESP_S_L
+Unique ID
+gge12
+LCSC Part Name
+1x19P 间距:2.54mm 直插
+Supplier Part
+C19268712
+Manufacturer
+XUNDA(讯答)
+Manufacturer Part
+XDM254-1-19-Z-8.5-G0
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/XDM254-1-19-Z-8.5-G0/20528604.html
+Supplier
+LCSC
+3D Model Title
+HDR-TH_19P-P2.54-F-LI-1X19P
+Holes Structure
+1x19P
+Pitch
+2.54mm
+Circular Hole / Square Hole
+Square Hole
+Mounting Type
+Through Hole
+Number of Rows
+1
+Number of Positions
+19P
+Current Rating
+3A
+Holes Direction
+Top
+Insulation Height
+8.5mm
+Contact Material
+Copper Alloy
+Operating Temperature
+-40℃~+105℃
+PIN Length
+3.2mm
+Name
+ESP32 1x19F LEFT
+Description
+Holes Structure:1x19P Pitch:2.54mm Circular Hole / Square Hole:Square Hole Mounting Type:Through Hole Number of Rows:1 Number of Positions:19P Current Rating:3A Holes Direction:Top Insulation Height:8.5mm Contact Material:Copper Alloy Operating Temperatur
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J_ESP_S_R
+FOOTPRINT
+HDR-TH_19P-P2.54-V-F
+PARTTYPE
+XDM254-1-19-Z-8.5-G0
+DESCRIPTION
+Holes Structure:1x19P Pitch:2.54mm Circular Hole / Square Hole:Square Hole Mounting Type:Through Hole Number of Rows:1 Number of Positions:19P Current Rating:3A Holes Direction:Top Insulation Height:8.5mm Contact Material:Copper Alloy Operating Temperatur
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+XDM254-1-19-Z-8.5-G0
+PCB Layer
+Default
+Symbol
+XDM254-1-19-Z-8.5-G0
+Designator
+J_ESP_S_R
+Unique ID
+gge13
+LCSC Part Name
+1x19P 间距:2.54mm 直插
+Supplier Part
+C19268712
+Manufacturer
+XUNDA(讯答)
+Manufacturer Part
+XDM254-1-19-Z-8.5-G0
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/XDM254-1-19-Z-8.5-G0/20528604.html
+Supplier
+LCSC
+3D Model Title
+HDR-TH_19P-P2.54-F-LI-1X19P
+Holes Structure
+1x19P
+Pitch
+2.54mm
+Circular Hole / Square Hole
+Square Hole
+Mounting Type
+Through Hole
+Number of Rows
+1
+Number of Positions
+19P
+Current Rating
+3A
+Holes Direction
+Top
+Insulation Height
+8.5mm
+Contact Material
+Copper Alloy
+Operating Temperature
+-40℃~+105℃
+PIN Length
+3.2mm
+Name
+ESP32 1x19F RIGHT
+Description
+Holes Structure:1x19P Pitch:2.54mm Circular Hole / Square Hole:Square Hole Mounting Type:Through Hole Number of Rows:1 Number of Positions:19P Current Rating:3A Holes Direction:Top Insulation Height:8.5mm Contact Material:Copper Alloy Operating Temperatur
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J_JOY
+FOOTPRINT
+HDR-TH_5P-P2.54-V-M
+PARTTYPE
+PZ254V-11-05P
+DESCRIPTION
+Pin Structure:1x5P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square pin Mounting Type:Through Hole Number of Rows:1 Number of Pins:5P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6.1mm Insulation Height:2.5mm Length of End C
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+PZ254V-11-05P
+PCB Layer
+Default
+Symbol
+PZ254V-11-05P
+Designator
+J_JOY
+Unique ID
+gge14
+LCSC Part Name
+1x5P 间距:2.54mm 方针 直插
+Supplier Part
+C492404
+Manufacturer
+XFCN(兴飞)
+Manufacturer Part
+PZ254V-11-05P
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/PZ254V-11-05P/502960.html
+Supplier
+LCSC
+3D Model Title
+HDR-TH_5P-P2.54-M-LI-1X5P
+Pin Structure
+1x5P
+Pitch
+2.54mm
+Row Spacing
+-
+Circluar Pins/Square Pins
+Square pin
+Mounting Type
+Through Hole
+Number of Rows
+1
+Number of Pins
+5P
+Current Rating
+3A
+Voltage Rating (Max)
+250V
+Length of Mating Pin
+6.1mm
+Insulation Height
+2.5mm
+Length of End Connection Pin
+3mm
+Contact Material
+Brass
+Contact Plating
+Gold
+Operating Temperature
+-40℃~+105℃
+Color
+Black
+Name
+KY-023/EC-1260 JOY GND / 3V3 / VRX / VRY / NC
+Description
+Pin Structure:1x5P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square pin Mounting Type:Through Hole Number of Rows:1 Number of Pins:5P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6.1mm Insulation Height:2.5mm Length of End C
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J_BTS_CTRL
+FOOTPRINT
+HDR-TH_8P-P2.54-V-M-R2-C4-S2.54
+PARTTYPE
+直排针2X4P 2.54mm
+DESCRIPTION
+Circluar Pins/Square Pins:- Current Rating (Max):- Voltage Rating (Max):- Length of Mating Pin:- Insulation Height:- Contact Material: 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+直排针2X4P 2.54mm
+PCB Layer
+Default
+Symbol
+Header-Male-2.54_2x4
+Designator
+J_BTS_CTRL
+Supplier
+LCSC
+Manufacturer
+BOOMELE(博穆精密)
+Manufacturer Part
+直排针2X4P 2.54mm
+Supplier Part
+C58363
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge15
+LCSC Part Name
+排针 2*4P 2.54mm
+Supplier Footprint
+插件,P=2.54mm
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20151026/1457707506726.pdf
+3D Model Title
+HDR-TH_8P-P2.54-M-LI-2X4P
+Circluar Pins/Square Pins
+-
+Current Rating (Max)
+-
+Voltage Rating (Max)
+-
+Length of Mating Pin
+-
+Insulation Height
+-
+Contact Material
+
+Name
+BTS7960 CTRL 2x4 RPWM/LPWM/EN/VCC/GND
+Description
+Circluar Pins/Square Pins:- Current Rating (Max):- Voltage Rating (Max):- Length of Mating Pin:- Insulation Height:- Contact Material: 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J_SW_ESTOP
+FOOTPRINT
+HDR-TH_2P-P2.54-V-M
+PARTTYPE
+PZ254V-11-02P
+DESCRIPTION
+Pin Structure:1x2P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square pin Mounting Type:Through Hole Number of Rows:1 Number of Pins:2P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6.1mm Insulation Height:2.5mm Length of End C
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+PZ254V-11-02P
+PCB Layer
+Default
+Symbol
+PZ254V-11-02P
+Designator
+J_SW_ESTOP
+Unique ID
+gge16
+LCSC Part Name
+1x2P 间距:2.54mm 方针 直插
+Supplier Part
+C492401
+Manufacturer
+XFCN(兴飞)
+Manufacturer Part
+PZ254V-11-02P
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/PZ254V-11-02P/502957.html
+Supplier
+LCSC
+3D Model Title
+HDR2.54-M-LI-1X2P
+Pin Structure
+1x2P
+Pitch
+2.54mm
+Row Spacing
+-
+Circluar Pins/Square Pins
+Square pin
+Mounting Type
+Through Hole
+Number of Rows
+1
+Number of Pins
+2P
+Current Rating
+3A
+Voltage Rating (Max)
+250V
+Length of Mating Pin
+6.1mm
+Insulation Height
+2.5mm
+Length of End Connection Pin
+3mm
+Contact Material
+Brass
+Contact Plating
+Gold
+Operating Temperature
+-40℃~+105℃
+Color
+Black
+Name
+SW ESTOP 2P
+Description
+Pin Structure:1x2P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square pin Mounting Type:Through Hole Number of Rows:1 Number of Pins:2P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6.1mm Insulation Height:2.5mm Length of End C
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_SW_ESTOP
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603KRX7R9BB104
+DESCRIPTION
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CC0603KRX7R9BB104
+PCB Layer
+Default
+Name
+100nF 50V
+Designator
+C_SW_ESTOP
+Symbol
+CC0603KRX7R9BB104
+Unique ID
+gge17
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C14663
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+CC0603KRX7R9BB104
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Description
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R_PU_ESTOP
+FOOTPRINT
+R0603
+PARTTYPE
+RC0603FR-0710KL
+DESCRIPTION
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+RC0603FR-0710KL
+PCB Layer
+Default
+Symbol
+RC0603FR-0710KL
+Designator
+R_PU_ESTOP
+Unique ID
+gge18
+LCSC Part Name
+厚膜电阻 10kΩ ±1% 100mW
+Supplier Part
+C98220
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+RC0603FR-0710KL
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/RC0603FR-0710KL/99429.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+10k 1%
+Description
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J_SW_DROP
+FOOTPRINT
+HDR-TH_2P-P2.54-V-M
+PARTTYPE
+PZ254V-11-02P
+DESCRIPTION
+Pin Structure:1x2P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square pin Mounting Type:Through Hole Number of Rows:1 Number of Pins:2P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6.1mm Insulation Height:2.5mm Length of End C
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+PZ254V-11-02P
+PCB Layer
+Default
+Symbol
+PZ254V-11-02P
+Designator
+J_SW_DROP
+Unique ID
+gge19
+LCSC Part Name
+1x2P 间距:2.54mm 方针 直插
+Supplier Part
+C492401
+Manufacturer
+XFCN(兴飞)
+Manufacturer Part
+PZ254V-11-02P
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/PZ254V-11-02P/502957.html
+Supplier
+LCSC
+3D Model Title
+HDR2.54-M-LI-1X2P
+Pin Structure
+1x2P
+Pitch
+2.54mm
+Row Spacing
+-
+Circluar Pins/Square Pins
+Square pin
+Mounting Type
+Through Hole
+Number of Rows
+1
+Number of Pins
+2P
+Current Rating
+3A
+Voltage Rating (Max)
+250V
+Length of Mating Pin
+6.1mm
+Insulation Height
+2.5mm
+Length of End Connection Pin
+3mm
+Contact Material
+Brass
+Contact Plating
+Gold
+Operating Temperature
+-40℃~+105℃
+Color
+Black
+Name
+SW DROP 2P
+Description
+Pin Structure:1x2P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square pin Mounting Type:Through Hole Number of Rows:1 Number of Pins:2P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6.1mm Insulation Height:2.5mm Length of End C
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_SW_DROP
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603KRX7R9BB104
+DESCRIPTION
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CC0603KRX7R9BB104
+PCB Layer
+Default
+Name
+100nF 50V
+Designator
+C_SW_DROP
+Symbol
+CC0603KRX7R9BB104
+Unique ID
+gge20
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C14663
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+CC0603KRX7R9BB104
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Description
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R_PU_DROP
+FOOTPRINT
+R0603
+PARTTYPE
+RC0603FR-0710KL
+DESCRIPTION
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+RC0603FR-0710KL
+PCB Layer
+Default
+Symbol
+RC0603FR-0710KL
+Designator
+R_PU_DROP
+Unique ID
+gge21
+LCSC Part Name
+厚膜电阻 10kΩ ±1% 100mW
+Supplier Part
+C98220
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+RC0603FR-0710KL
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/RC0603FR-0710KL/99429.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+10k 1%
+Description
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J_SW_HAUL
+FOOTPRINT
+HDR-TH_2P-P2.54-V-M
+PARTTYPE
+PZ254V-11-02P
+DESCRIPTION
+Pin Structure:1x2P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square pin Mounting Type:Through Hole Number of Rows:1 Number of Pins:2P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6.1mm Insulation Height:2.5mm Length of End C
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+PZ254V-11-02P
+PCB Layer
+Default
+Symbol
+PZ254V-11-02P
+Designator
+J_SW_HAUL
+Unique ID
+gge22
+LCSC Part Name
+1x2P 间距:2.54mm 方针 直插
+Supplier Part
+C492401
+Manufacturer
+XFCN(兴飞)
+Manufacturer Part
+PZ254V-11-02P
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/PZ254V-11-02P/502957.html
+Supplier
+LCSC
+3D Model Title
+HDR2.54-M-LI-1X2P
+Pin Structure
+1x2P
+Pitch
+2.54mm
+Row Spacing
+-
+Circluar Pins/Square Pins
+Square pin
+Mounting Type
+Through Hole
+Number of Rows
+1
+Number of Pins
+2P
+Current Rating
+3A
+Voltage Rating (Max)
+250V
+Length of Mating Pin
+6.1mm
+Insulation Height
+2.5mm
+Length of End Connection Pin
+3mm
+Contact Material
+Brass
+Contact Plating
+Gold
+Operating Temperature
+-40℃~+105℃
+Color
+Black
+Name
+SW HAUL 2P
+Description
+Pin Structure:1x2P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square pin Mounting Type:Through Hole Number of Rows:1 Number of Pins:2P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6.1mm Insulation Height:2.5mm Length of End C
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_SW_HAUL
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603KRX7R9BB104
+DESCRIPTION
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CC0603KRX7R9BB104
+PCB Layer
+Default
+Name
+100nF 50V
+Designator
+C_SW_HAUL
+Symbol
+CC0603KRX7R9BB104
+Unique ID
+gge23
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C14663
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+CC0603KRX7R9BB104
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Description
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R_PU_HAUL
+FOOTPRINT
+R0603
+PARTTYPE
+RC0603FR-0710KL
+DESCRIPTION
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+RC0603FR-0710KL
+PCB Layer
+Default
+Symbol
+RC0603FR-0710KL
+Designator
+R_PU_HAUL
+Unique ID
+gge24
+LCSC Part Name
+厚膜电阻 10kΩ ±1% 100mW
+Supplier Part
+C98220
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+RC0603FR-0710KL
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/RC0603FR-0710KL/99429.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+10k 1%
+Description
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J_SW_PAYOUT
+FOOTPRINT
+HDR-TH_2P-P2.54-V-M
+PARTTYPE
+PZ254V-11-02P
+DESCRIPTION
+Pin Structure:1x2P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square pin Mounting Type:Through Hole Number of Rows:1 Number of Pins:2P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6.1mm Insulation Height:2.5mm Length of End C
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+PZ254V-11-02P
+PCB Layer
+Default
+Symbol
+PZ254V-11-02P
+Designator
+J_SW_PAYOUT
+Unique ID
+gge25
+LCSC Part Name
+1x2P 间距:2.54mm 方针 直插
+Supplier Part
+C492401
+Manufacturer
+XFCN(兴飞)
+Manufacturer Part
+PZ254V-11-02P
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/PZ254V-11-02P/502957.html
+Supplier
+LCSC
+3D Model Title
+HDR2.54-M-LI-1X2P
+Pin Structure
+1x2P
+Pitch
+2.54mm
+Row Spacing
+-
+Circluar Pins/Square Pins
+Square pin
+Mounting Type
+Through Hole
+Number of Rows
+1
+Number of Pins
+2P
+Current Rating
+3A
+Voltage Rating (Max)
+250V
+Length of Mating Pin
+6.1mm
+Insulation Height
+2.5mm
+Length of End Connection Pin
+3mm
+Contact Material
+Brass
+Contact Plating
+Gold
+Operating Temperature
+-40℃~+105℃
+Color
+Black
+Name
+SW PAYOUT 2P
+Description
+Pin Structure:1x2P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square pin Mounting Type:Through Hole Number of Rows:1 Number of Pins:2P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6.1mm Insulation Height:2.5mm Length of End C
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_SW_PAYOUT
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603KRX7R9BB104
+DESCRIPTION
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CC0603KRX7R9BB104
+PCB Layer
+Default
+Name
+100nF 50V
+Designator
+C_SW_PAYOUT
+Symbol
+CC0603KRX7R9BB104
+Unique ID
+gge26
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C14663
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+CC0603KRX7R9BB104
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Description
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R_PU_PAYOUT
+FOOTPRINT
+R0603
+PARTTYPE
+RC0603FR-0710KL
+DESCRIPTION
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+RC0603FR-0710KL
+PCB Layer
+Default
+Symbol
+RC0603FR-0710KL
+Designator
+R_PU_PAYOUT
+Unique ID
+gge27
+LCSC Part Name
+厚膜电阻 10kΩ ±1% 100mW
+Supplier Part
+C98220
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+RC0603FR-0710KL
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/RC0603FR-0710KL/99429.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+10k 1%
+Description
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+TP_12V_S
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+5010-Testpointred
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+5010-Testpointred
+PCB Layer
+Default
+Symbol
+5010-TESTPOINTRED
+Designator
+TP_12V_S
+Unique ID
+gge28
+LCSC Part Name
+5010-Testpointred
+Supplier Part
+C9900015875
+Manufacturer
+
+Manufacturer Part
+5010-Testpointred
+Supplier Footprint
+插件
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+TESTPOINT-TH_BD3.2
+Name
+TP 12V_SHORE
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+TP_5V_S
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+5010-Testpointred
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+5010-Testpointred
+PCB Layer
+Default
+Symbol
+5010-TESTPOINTRED
+Designator
+TP_5V_S
+Unique ID
+gge29
+LCSC Part Name
+5010-Testpointred
+Supplier Part
+C9900015875
+Manufacturer
+
+Manufacturer Part
+5010-Testpointred
+Supplier Footprint
+插件
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+TESTPOINT-TH_BD3.2
+Name
+TP 5V_SHORE
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+TP_3V3_S
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+5010-Testpointred
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+5010-Testpointred
+PCB Layer
+Default
+Symbol
+5010-TESTPOINTRED
+Designator
+TP_3V3_S
+Unique ID
+gge30
+LCSC Part Name
+5010-Testpointred
+Supplier Part
+C9900015875
+Manufacturer
+
+Manufacturer Part
+5010-Testpointred
+Supplier Footprint
+插件
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+TESTPOINT-TH_BD3.2
+Name
+TP 3V3_SHORE
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+TP_GND_S
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+5010-Testpointred
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+5010-Testpointred
+PCB Layer
+Default
+Symbol
+5010-TESTPOINTRED
+Designator
+TP_GND_S
+Unique ID
+gge31
+LCSC Part Name
+5010-Testpointred
+Supplier Part
+C9900015875
+Manufacturer
+
+Manufacturer Part
+5010-Testpointred
+Supplier Footprint
+插件
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+TESTPOINT-TH_BD3.2
+Name
+TP GND_SHORE
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+(
+12V_SHORE 
+J_SHORE_12V-1 KF128-5.08-2P-AA-1 Passive 
+C_BTS_BULK-1 EEUFR1E102-1 Input   
+C_BTS_HF-1 CC0603KRX7R9BB104-1 Passive 
+J_BTS_PWR-1 KF128-5.08-2P-AA-1 Passive 
+J_BUCK_S_IN-1 KF128-5.08-2P-AA-1 Passive 
+TP_12V_S-1 5010-Testpointred-1 Passive 
+)
+(
+GND_SHORE 
+J_SHORE_12V-2 KF128-5.08-2P-AA-2 Passive 
+C_BTS_BULK-2 EEUFR1E102-2 Input   
+C_BTS_HF-2 CC0603KRX7R9BB104-2 Passive 
+J_BTS_PWR-2 KF128-5.08-2P-AA-2 Passive 
+J_BUCK_S_IN-2 KF128-5.08-2P-AA-2 Passive 
+J_BUCK_S_OUT-2 KF128-5.08-2P-AA-2 Passive 
+C_SHORE_BULK-2 EEUFR1E102-2 Input   
+C_SHORE_HF-2 CC0603KRX7R9BB104-2 Passive 
+J_ESP_S_L-14 XDM254-1-19-Z-8.5-G0-14 Passive 
+J_ESP_S_R-1 XDM254-1-19-Z-8.5-G0-1 Passive 
+J_ESP_S_R-7 XDM254-1-19-Z-8.5-G0-7 Passive 
+J_JOY-1 PZ254V-11-05P-1 Passive 
+J_BTS_CTRL-8 直排针2X4P 2.54mm-8 Input   
+J_SW_ESTOP-2 PZ254V-11-02P-2 Passive 
+C_SW_ESTOP-2 CC0603KRX7R9BB104-2 Passive 
+J_SW_DROP-2 PZ254V-11-02P-2 Passive 
+C_SW_DROP-2 CC0603KRX7R9BB104-2 Passive 
+J_SW_HAUL-2 PZ254V-11-02P-2 Passive 
+C_SW_HAUL-2 CC0603KRX7R9BB104-2 Passive 
+J_SW_PAYOUT-2 PZ254V-11-02P-2 Passive 
+C_SW_PAYOUT-2 CC0603KRX7R9BB104-2 Passive 
+TP_GND_S-1 5010-Testpointred-1 Passive 
+)
+(
+5V_SHORE 
+J_BUCK_S_OUT-1 KF128-5.08-2P-AA-1 Passive 
+C_SHORE_BULK-1 EEUFR1E102-1 Input   
+C_SHORE_HF-1 CC0603KRX7R9BB104-1 Passive 
+JP_USB_SHORE-1 PZ254V-11-02P-1 Passive 
+TP_5V_S-1 5010-Testpointred-1 Passive 
+)
+(
+ESP_SHORE_VIN 
+JP_USB_SHORE-2 PZ254V-11-02P-2 Passive 
+J_ESP_S_L-19 XDM254-1-19-Z-8.5-G0-19 Passive 
+)
+(
+3V3_SHORE 
+J_ESP_S_L-1 XDM254-1-19-Z-8.5-G0-1 Passive 
+J_JOY-2 PZ254V-11-05P-2 Passive 
+J_BTS_CTRL-7 直排针2X4P 2.54mm-7 Input   
+R_PU_ESTOP-2 RC0603FR-0710KL-2 Input   
+R_PU_DROP-2 RC0603FR-0710KL-2 Input   
+R_PU_HAUL-2 RC0603FR-0710KL-2 Input   
+R_PU_PAYOUT-2 RC0603FR-0710KL-2 Input   
+TP_3V3_S-1 5010-Testpointred-1 Passive 
+)
+(
+JOY_VRY 
+J_ESP_S_L-5 XDM254-1-19-Z-8.5-G0-5 Passive 
+J_JOY-4 PZ254V-11-05P-4 Passive 
+)
+(
+JOY_VRX 
+J_ESP_S_L-6 XDM254-1-19-Z-8.5-G0-6 Passive 
+J_JOY-3 PZ254V-11-05P-3 Passive 
+)
+(
+BTN_ESTOP 
+J_ESP_S_L-7 XDM254-1-19-Z-8.5-G0-7 Passive 
+J_SW_ESTOP-1 PZ254V-11-02P-1 Passive 
+C_SW_ESTOP-1 CC0603KRX7R9BB104-1 Passive 
+R_PU_ESTOP-1 RC0603FR-0710KL-1 Input   
+)
+(
+BTN_DROP 
+J_ESP_S_L-9 XDM254-1-19-Z-8.5-G0-9 Passive 
+J_SW_DROP-1 PZ254V-11-02P-1 Passive 
+C_SW_DROP-1 CC0603KRX7R9BB104-1 Passive 
+R_PU_DROP-1 RC0603FR-0710KL-1 Input   
+)
+(
+BTN_HAUL 
+J_ESP_S_L-10 XDM254-1-19-Z-8.5-G0-10 Passive 
+J_SW_HAUL-1 PZ254V-11-02P-1 Passive 
+C_SW_HAUL-1 CC0603KRX7R9BB104-1 Passive 
+R_PU_HAUL-1 RC0603FR-0710KL-1 Input   
+)
+(
+BTN_PAYOUT 
+J_ESP_S_L-11 XDM254-1-19-Z-8.5-G0-11 Passive 
+J_SW_PAYOUT-1 PZ254V-11-02P-1 Passive 
+C_SW_PAYOUT-1 CC0603KRX7R9BB104-1 Passive 
+R_PU_PAYOUT-1 RC0603FR-0710KL-1 Input   
+)
+(
+BTS_EN 
+J_ESP_S_R-3 XDM254-1-19-Z-8.5-G0-3 Passive 
+J_BTS_CTRL-3 直排针2X4P 2.54mm-3 Input   
+J_BTS_CTRL-4 直排针2X4P 2.54mm-4 Input   
+)
+(
+BTS_LPWM 
+J_ESP_S_R-11 XDM254-1-19-Z-8.5-G0-11 Passive 
+J_BTS_CTRL-2 直排针2X4P 2.54mm-2 Input   
+)
+(
+BTS_RPWM 
+J_ESP_S_R-12 XDM254-1-19-Z-8.5-G0-12 Passive 
+J_BTS_CTRL-1 直排针2X4P 2.54mm-1 Input   
+)
